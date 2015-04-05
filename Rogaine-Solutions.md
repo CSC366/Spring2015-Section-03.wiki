@@ -10,3 +10,4 @@ All your data are massage by us
 * How much should the client be able to configure the match guidelines? Would this include thresholds for fuzzy string matching, and sets of column attributes that must match between multiple records to determine a match?
 * How do we deal with conflicting data? For instance, where an record says that it is an organization but includes a date of birth.
 * Are there any known inaccuracies in the data provided?
+* What level of detail is required to report/audit the consolidations of records that are found to be matching?
