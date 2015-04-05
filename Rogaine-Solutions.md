@@ -1,1 +1,1 @@
-All your data is massaged is massage by us
+All your data are massage by us
