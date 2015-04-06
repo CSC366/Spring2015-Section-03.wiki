@@ -1,6 +1,6 @@
 # Members
 * Christian Perry
-* Alex Chang
+* Alec Cheung
 * Pate Cobb 
 * Kevin Tom
 * Joey Wilson
