@@ -17,12 +17,14 @@
 ###Cleansing Questions###
 1. What do we do if there is conflicting information with individual/organization status? Do we trust the given status more? Are there any attributes that we should trust to be more accurate than others?
 
+2. Is using nine digit postal codes always preferable to five digit? Or is it better for all data to be uniform?
+
 ###Matching Questions###
 1. Are there domain-specific match rules for medical providers aside from not matching "Individual" and "Organization" to each other?
 
-2. May we use external databases such as the National Plan and Provider Enumeration System (NPPES) in addition to the provided files?
+2. May we use external databases such as the National Plan and Provider Enumeration System (NPPES) or White Pages in addition to the provided files?
 
 3. How many close matches on attributes is needed to be considered for consolidation? Which attributes are weighed more (ie. name)?
 
 ###Survivorship Questions###
-TBD
+1. Is there is data found in only one record (i.e. not disputed by other records), should it always end up in the master record? What if that record seems otherwise unreliable?
