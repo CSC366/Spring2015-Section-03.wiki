@@ -11,3 +11,4 @@
 * [Blue Ballers](https://github.com/CSC366/Spring2015-Section-03/wiki/Blue-Ballers)
 * [To Be Determined](https://github.com/CSC366/Spring2015-Section-03/wiki/To-Be-Determined)
 * [The Automatons](https://github.com/CSC366/Spring2015-Section-03/wiki/The-Automatons)
+* [I-Double L-Eagle](https://github.com/CSC366/Spring2015-Section-03/wiki/I-Double-L-Eagle)
