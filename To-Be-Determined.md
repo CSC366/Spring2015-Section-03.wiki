@@ -5,6 +5,7 @@
 * Binh Robles
 * Brandon Leventhal
 * Ian Kingsbury
+
 ## Q&A Questions
 * When we receive the data, will the Extract and Transformation processes already been done from the ETL (first step)? 
 * When the data is transformed during ETL, is it transformed into a data format or a new data model (ie. with schema)?
