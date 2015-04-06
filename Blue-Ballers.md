@@ -12,4 +12,10 @@
 
 * What is the format of the audit report? Do we need to show the original rows that we decided to merge and then an explanation? Matching function?
 
-* What are we writing in SQL vs Python?
+* What are we writing in SQL vs Python? Is there a suggestion to what should be done in which language?
+
+* What do you want for the extraction of data into a flat format?
+
+* Is there a pre-defined set of tables that we should be looking at doing? 
+
+* What happens if a provider has more than two specialties? 
