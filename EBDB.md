@@ -1,3 +1,10 @@
+# Members
+* Christian Perry
+* Alex Chang
+* Pate Cobb 
+* Kevin Tom
+* Joey Wilson
+
 # Q/A Session
 
 1. Since the judgements on what make up the "best" data are left to our discretion, do we just arbitrarily choose the best data? (Ex. Dr. Ozwald is the "best" version between Oz, Ozzy, and Ozwald).
