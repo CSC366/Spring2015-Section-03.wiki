@@ -33,7 +33,7 @@ Cleaning up addresses can help but they don't have to be mailing addresses.
 
 [X-][(XXX) ]XXX-XXXX[xXXX]
 
---- OUT OF TIME ---
+--- OUT OF TIME ---   
 7. How are the results scored?
 
 8. Will empty fields be denominated as Null in the data release?
