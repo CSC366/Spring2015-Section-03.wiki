@@ -11,3 +11,7 @@ Just to be clear, the tools and languages we choose to use in our implementation
 8. Just to be clear, the tools and languages we choose to use in our implementations of each step are completely up to us? 
    8A. For example, we use scripting langauges for cleansing prior to creation of our load scripts. Or if for whatever reason we decided to use another database for the final master data we could do that as well. 
 9. What happens when / how often does it occur that an MDM solution actually erroneously de-duplicates tuples that were in fact different?  How can you ensure that this doesn’t happen, without sacrificing the functionality itself?
+9. What does the format of the audit log look like?
+10.  Is there any way that an individual can conflict with an organization
+     10A: No
+ 
