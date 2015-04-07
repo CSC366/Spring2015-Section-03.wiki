@@ -9,6 +9,7 @@
 
 * [The Rolling Pebbles](https://github.com/CSC366/Spring2015-Section-03/wiki/The-Rolling-Pebbles)
 * [Blue Ballers](https://github.com/CSC366/Spring2015-Section-03/wiki/Blue-Ballers)
+* [EBDB] (https://github.com/CSC366/Spring2015-Section-03/wiki/EBDB)
 * [To Be Determined](https://github.com/CSC366/Spring2015-Section-03/wiki/To-Be-Determined)
 * [The Automatons](https://github.com/CSC366/Spring2015-Section-03/wiki/The-Automatons)
 * [I-Double L-Eagle](https://github.com/CSC366/Spring2015-Section-03/wiki/I-Double-L-Eagle)
