@@ -13,7 +13,7 @@ Its up to our discretion, give a description of how we came to our decisions. If
 
 2. What are client-configurable guidelines? Can we have a concrete example?
 
-2 people are the same if everything about them is the same
+Two people are the same if everything about them is the same
 
 3. Are we allowed to use external libraries/other code?
 
@@ -32,8 +32,6 @@ Cleaning up addresses can help but they don't have to be mailing addresses.
 6. Do we hard-code formats for phone numbers, etc or should that be configurable?
 
 [X-][(XXX) ]XXX-XXXX[xXXX]
-
---- OUT OF TIME ---
 
 7. How are the results scored?
 
