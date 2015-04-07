@@ -5,4 +5,4 @@
 4. Kevin Tsui
 5. Cameron Olson
 
-###[Initial Q&A ](#)
+###[Initial Q&A ](https://github.com/CSC366/Spring2015-Section-03/wiki/The-Real-Katzenjammers-Initial-Q&A)
