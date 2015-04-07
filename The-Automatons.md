@@ -6,10 +6,10 @@
 * Andrew Gilbert _@andyg0808_
 
 # Q/A Session
-### Matching
+### Matching criteria
 1. Are there custom matching rules required? If so, how will we be provided the custom matching rules? Is there a specific way we must implement the custom matching rules?
 
-2. Are we implementing a match-tightness lever? If so, magical is it supposed to be? Is that up to us?
+2. Are we implementing a match-tightness lever? If so, how magical is it supposed to be? Is that up to us?
 
 3. What should happen if we have contradictory data in two records, or if we have records we want a human to look at? Do we need an interface for that? How does human input get logged for the audit?
 
