@@ -1,4 +1,4 @@
- #Members
+# Members
 1. Grant Campanelli
 2. Vince Escoto
 3. Mitch Fierro
