@@ -48,3 +48,6 @@ ANSWER: "You tell me."  It should be easy to be able to adjust how we are matchi
 1. Is there is data found in only one record (i.e. not disputed by other records), should it always end up in the master record? What if that record seems otherwise unreliable?
 
 ANSWER: Sometimes, there's unreliable sources of data.  If you believe the data is wrong, then it doesn't have to be in the master record.  A log of the removed records should be created for the audit trail.
+
+###Other###
+A data steward dashboard is extra-credit.  Interactive UI to allow a data steward to make an informed decision about an unknown record. A vs. B? Allow human to select.
