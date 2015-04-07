@@ -7,6 +7,7 @@
 * Will there always be exactly one type?
 
 ### Name
+* Will there be accent marks in the names?
 * Will there be similar names that point to different people?
 * Will there be same names that point to different people?
 * Will there be same names that point to same people but have different records?
