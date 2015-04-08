@@ -8,9 +8,6 @@
 
 ## [Q&A](https://github.com/CSC366/Spring2015-Section-03/wiki/To-Be-Determined-Q&A)
 
-Q&A
----
-
 Q: When we receive the data, will the Extract and Transformation processes already been done from the ETL (first step)? 
 
 A: It’s been done on the client side, but we have to do our own to get it into our database.
