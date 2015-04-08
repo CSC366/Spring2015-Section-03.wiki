@@ -14,4 +14,5 @@
 * [The Automatons](https://github.com/CSC366/Spring2015-Section-03/wiki/The-Automatons)
 * [I-Double L-Eagle](https://github.com/CSC366/Spring2015-Section-03/wiki/I-Double-L-Eagle)
 * [The Real Katzenjammers](https://github.com/CSC366/Spring2015-Section-03/wiki/The-Real-Katzenjammers)
+* [Rogaine Solutions] (https://github.com/CSC366/Spring2015-Section-03/wiki/Rogaine-Solutions)
 
