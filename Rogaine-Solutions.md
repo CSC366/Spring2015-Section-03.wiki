@@ -32,5 +32,3 @@ All your data are massage by us
 * Will the data be provided in multiple different formats?
 
 > While only one flat file will be provided, there will likely be inconsistencies in the records of the dataset. This could include additional information entered into a field for personal use, or attributes shifted by a number of columns, etc.
-
-* Can we consider any of the attributes to be durable attributes?
