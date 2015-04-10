@@ -1,5 +1,5 @@
 ##The Real Katzenjammers Initial Q&A
-1. Who decides survivorship. Is it on us to decide what is considered the “best truth” or do you (the customers) have a particular idea of what source of data is more reliable? 
+1. . Who decides survivorship. Is it on us to decide what is considered the “best truth” or do you (the customers) have a particular idea of what source of data is more reliable? 
 
 **Answer:** "That's the question..."
 
