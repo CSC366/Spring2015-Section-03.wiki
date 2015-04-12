@@ -43,4 +43,6 @@ We will find out when we get the data.
 
 10 What is in the audit report? *** Every decision vs Rules
 
+Audit report is a table listing the who, what, where, and why of the decision making process. The actual format will be determined on a team-to-team basis.
+
 11 We need auditing on consolidations, do we need to audit cleansing as well?
