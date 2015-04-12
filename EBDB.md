@@ -8,16 +8,16 @@
 # Q/A Session
 
 1. Since the judgements on what make up the "best" data are left to our discretion, do we just arbitrarily choose the best data? (Ex. Dr. Ozwald is the "best" version between Oz, Ozzy, and Ozwald).          
-**Answer:** Its up to our discretion, give a description of how we came to our decisions. If there is data present. 
+**Answer:** Its up to our discretion, but give a description of how we came to our decisions.
 
 2. What are client-configurable guidelines? Can we have a concrete example?       
-**Answer:** Two people are the same if everything about them is the same
+**Answer:** Ex. Two people are the same if everything about them is the same. Basically, our program should be configurable to whatever matching guidelines the client might come up with. We shouldn't have to rewrite our entire project if the client changes a decision 6 months down the line.
 
 3. Are we allowed to use external libraries/other code?       
 **Answer:** Yes as long as we can tell what it is doing and give guarantees. Utility code YES. Decision making code NO.
 
 4. Where and how did you get the data?           
-**Answer:** From a list of national providers and then mucked up the data.  
+**Answer:** From a list of national providers and then we mucked up the data.  
 
 5. Do we have to cleanse the addresses?      
 **Answer:** Cleaning up addresses can help but they don't have to be mailing addresses.
@@ -32,9 +32,9 @@
 **Answer:** We will find out when we get the data. 
 
 9. What deliverable's will we need to submit?         
-**Answer:** A flat file with our mastered data, a crosswalk file, and address file, and the audit report.
+**Answer:** A flat file with our master data, a crosswalk file, and address file, and the audit report.
 
-10. What is in the audit report? *** Every decision vs Rules      
+10. What is in the audit report?      
 **Answer:** Audit report is a table listing the who, what, where, and why of the decision making process. The actual format will be determined on a team-to-team basis.
 
 11. We need auditing on consolidations, do we need to audit cleansing as well?      
