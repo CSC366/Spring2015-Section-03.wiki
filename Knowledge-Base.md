@@ -1,6 +1,22 @@
 ## Source Information
+* Will there be a single flat file provided, or will we be given multiple files for the one time data load? If multiple files are provided, will the source file information need to be present in the audit report?
+
+Single flat file single system. Specialty codes will be another file.
+
+* Can we assume that the provider specialty codes are valid? And may we cross-reference via [Centers for Medicaid and Medicaid Services](http://www.cms.gov/Medicare/Provider-Enrollment-and-Certification/MedicareProviderSupEnroll/Taxonomy.html) documentation?
+
+There will be a lookup table provided for the provider specialty codes.  We cannot assume specialties are accurate.
+
+* How will null fields be shown in the files?
+
+"Not telling"
+
 ## Matching
 ## Cleansing
+* Is there any indication of time which might signal as a more trustworthy entry?
+
+It is up to us whether or not to determine if time is valuable (makes more sense or less?) Nothing inherently in time will provide information. (client can)
+
 ## Auditing
 ## Deliverables
 ## Misc
