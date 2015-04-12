@@ -14,28 +14,28 @@
 ## Matching
 1. Are there domain-specific match rules for medical providers aside from not matching "Individual" and "Organization" to each other?
 
-no
+    no
 
 2. May we use external databases such as the National Plan and Provider Enumeration System (NPPES) or White Pages in addition to the provided files?
 
-Yes, but you must include the reference data in your entity relationship model. The data must be properly declared and modeled. Free reference data is not the cleanest.  Reference data is not easy.
+    Yes, but you must include the reference data in your entity relationship model. The data must be properly declared and modeled. Free reference data is not the cleanest.  Reference data is not easy.
 
 2. How many close matches on attributes is needed to be considered for consolidation? Which attributes are weighed more (ie. name)?
 
-"You tell me."  It should be easy to be able to adjust how we are matching things.
+    "You tell me."  It should be easy to be able to adjust how we are matching things.
 
 ## Cleansing
 1. Is there any indication of time which might signal as a more trustworthy entry?
 
-It is up to us whether or not to determine if time is valuable (makes more sense or less?) Nothing inherently in time will provide information. (client can)
+    It is up to us whether or not to determine if time is valuable (makes more sense or less?) Nothing inherently in time will provide information. (client can)
 
 2. What do we do if there is conflicting information with individual/organization status? Do we trust the given status more? Are there any attributes that we should trust to be more accurate than others?
 
-No conflicts between individuals and orgs.  We may see sole proprietors, who have a company with the same name.  There can be an individual and orgs with the same name.  Don't merge people and orgs.
+    No conflicts between individuals and orgs.  We may see sole proprietors, who have a company with the same name.  There can be an individual and orgs with the same name.  Don't merge people and orgs.
 
 3. Is using nine digit postal codes always preferable to five digit? Or is it better for all data to be uniform?
 
-Clients typically consider more information. Take more over less. Output should be as precise as it can be.
+    Clients typically consider more information. Take more over less. Output should be as precise as it can be.
 
 ## Auditing
 ## Deliverables
@@ -43,7 +43,7 @@ Clients typically consider more information. Take more over less. Output should 
 
 1. If there is data found in only one record (i.e. not disputed by other records), should it always end up in the master record? What if that record seems otherwise unreliable?
 
-Sometimes, there's unreliable sources of data.  If you believe the data is wrong, then it doesn't have to be in the master record.  A log of the removed records should be created for the audit trail.
+    Sometimes, there's unreliable sources of data.  If you believe the data is wrong, then it doesn't have to be in the master record.  A log of the removed records should be created for the audit trail.
 
 
 ***
