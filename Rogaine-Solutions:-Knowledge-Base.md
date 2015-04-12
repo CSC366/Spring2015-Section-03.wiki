@@ -1,7 +1,7 @@
-# Input File Information
+## Input File Information
 
-# Database Structure
+## Database Structure
 
-# Consolidation
+## Consolidation
 
-# Miscellaneous
+## Miscellaneous
