@@ -16,3 +16,5 @@
 * [The Real Katzenjammers](https://github.com/CSC366/Spring2015-Section-03/wiki/The-Real-Katzenjammers)
 * [Rogaine Solutions] (https://github.com/CSC366/Spring2015-Section-03/wiki/Rogaine-Solutions)
 
+**[Knowledge Base](https://github.com/CSC366/Spring2015-Section-03/wiki/Knowledge-Base)**
+
