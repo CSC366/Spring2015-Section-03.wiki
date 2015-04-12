@@ -1,11 +1,11 @@
 ## Source Information
 1. Will there be a single flat file provided, or will we be given multiple files for the one time data load? If multiple files are provided, will the source file information need to be present in the audit report?
 
-- Single flat file single system. Specialty codes will be another file.
+    Single flat file single system. Specialty codes will be another file.
 
 2. Can we assume that the provider specialty codes are valid? And may we cross-reference via [Centers for Medicaid and Medicaid Services](http://www.cms.gov/Medicare/Provider-Enrollment-and-Certification/MedicareProviderSupEnroll/Taxonomy.html) documentation?
 
-There will be a lookup table provided for the provider specialty codes.  We cannot assume specialties are accurate.
+    There will be a lookup table provided for the provider specialty codes.  We cannot assume specialties are accurate.
 
 3. How will null fields be shown in the files?
 
