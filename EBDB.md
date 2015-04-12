@@ -35,11 +35,15 @@ Cleaning up addresses can help but they don't have to be mailing addresses.
 
 7 How are the results scored?
 
+To be determined.
+
 8 Will empty fields be denominated as Null in the data release?
 
 We will find out when we get the data. 
 
 9 What deliverable's will we need to submit?
+
+A flat file with our mastered data, a crosswalk file, and address file, and the audit report.
 
 10 What is in the audit report? *** Every decision vs Rules
 
