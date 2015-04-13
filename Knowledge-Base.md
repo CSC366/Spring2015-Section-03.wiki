@@ -40,7 +40,7 @@
     Reference data from other sources is often used by Gaine Solutions in order to find possible duplicates. Teams are allowed to do the same. However, the other data must be included in our own databases and beware that other data many not be clean or even accurate.
 
 7. Is this entire consolidation process meant to be completely automated? Or can there be manual changes made in case some areas weren't consolidated in the automated process?  
-**Answer:** It’s not completely automated. Data stewards can be useful. It will be wise to use software to do most of the automation but there will be cases where a human would have to determine what to keep/discard.
+    It’s not completely automated. Data stewards can be useful. It will be wise to use software to do most of the automation but there will be cases where a human would have to determine what to keep/discard.
 
 ## Cleansing
 1. Is there any indication of time which might signal as a more trustworthy entry?
