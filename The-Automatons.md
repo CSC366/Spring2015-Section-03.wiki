@@ -14,7 +14,7 @@
 > That would be a nice feature to implement. It would go nice with the dashboard but it may be possible that not all rules can be quantified to fit in a lever. 
 
 * What should happen if we have contradictory data in two records, or if we have records we want a human to look at? Do we need an interface for that? How does human input get logged for the audit?
-> You should talk to the client when encountering ambiguous situations that someone with inside knowledge could solve. A data steward interface is optional and extra credit. The log should identify the person that made the decision and a reason for the decision.
+> You should talk to the client when encountering ambiguous situations that someone with inside knowledge could solve. The core process should be fully automated. A data steward interface is optional and extra credit. The log should identify the person that made the decision and a reason for the decision.
 
 * Are we to write our own versions of algorithms, or should we expect to be stitching things together from parts?
 > You will be responsible for designing your own algorithms and implementing those designs. The algorithm should be able to easily adapt to the client's needs.
