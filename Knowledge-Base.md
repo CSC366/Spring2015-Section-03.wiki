@@ -9,7 +9,10 @@
 
 3. How will null fields be shown in the files?
 
-"Not telling"
+    "Not telling"
+
+4. Is there any way that an individual can conflict with an organization?  
+    If there is a record for a person typed as an 'Individual' and a record for the same person typed as an 'Organization' the two records SHOULD NOT be consolidated. 
 
 ## Matching
 1. Are there domain-specific match rules for medical providers aside from not matching "Individual" and "Organization" to each other?
@@ -20,9 +23,24 @@
 
     Yes, but you must include the reference data in your entity relationship model. The data must be properly declared and modeled. Free reference data is not the cleanest.  Reference data is not easy.
 
-2. How many close matches on attributes is needed to be considered for consolidation? Which attributes are weighed more (ie. name)?
+3. How many close matches on attributes is needed to be considered for consolidation? Which attributes are weighed more (ie. name)?
 
     "You tell me."  It should be easy to be able to adjust how we are matching things.
+
+4. Who decides survivorship. Is it on us to decide what is considered the “best truth” or do you (the customers) have a particular idea of what source of data is more reliable?
+
+    "That's the question..."
+
+5. (continuation of question 4) Let’s say there are 3 slightly differently spelled names that we are trying to resolve to 1 name, how do we choose which name is the correct name?
+
+    It’s mostly up to the teams, just explain why certain decisions were made. A good rule of thumb would be if the last name, birthday, first name (like 80% match for the first name).   
+
+6. There are online government databases that allow search functionality on location and specialty. Considering that the data provided to us is real data, would you recommend using information from databases like these to determine survivorship?
+
+    Reference data from other sources is often used by Gaine Solutions in order to find possible duplicates. Teams are allowed to do the same. However, the other data must be included in our own databases and beware that other data many not be clean or even accurate.
+
+7. Is this entire consolidation process meant to be completely automated? Or can there be manual changes made in case some areas weren't consolidated in the automated process?  
+**Answer:** It’s not completely automated. Data stewards can be useful. It will be wise to use software to do most of the automation but there will be cases where a human would have to determine what to keep/discard.
 
 ## Cleansing
 1. Is there any indication of time which might signal as a more trustworthy entry?
@@ -38,7 +56,16 @@
     Clients typically consider more information. Take more over less. Output should be as precise as it can be.
 
 ## Auditing
+
+1. Is there a specific format that our auditing must take?  
+
+    Must be stored in a table so audits can be reviewed using queries.
+
 ## Deliverables
+1. Does our final solution have to be exactly perfect or is there a margin error that is allowed?
+ 
+    There is an exact answer key but our outcome doesn’t have to match up exactly. The goal is to be able to justify our final product with audits for each decision. The amount of mistakes are relative to the other teams as well. 
+
 ## Misc
 
 1. If there is data found in only one record (i.e. not disputed by other records), should it always end up in the master record? What if that record seems otherwise unreliable?
