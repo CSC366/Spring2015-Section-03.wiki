@@ -43,6 +43,7 @@
     It’s not completely automated. Data stewards can be useful. It will be wise to use software to do most of the automation but there will be cases where a human would have to determine what to keep/discard.
 
 8. Are there custom matching rules required? If so, how will we be provided the custom matching rules? Is there a specific way we must implement the custom matching rules?
+    
     Yes. Rules will be provided by the client in plain English. You must be able to accommodate changes to the rules. e.g. No match may happen without a match on the last name. 
 
 ## Cleansing
