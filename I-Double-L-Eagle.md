@@ -5,4 +5,6 @@
 * [Daniel Mangin](https://github.com/AzureEnigma)
 * [Neil Nordhof](https://github.com/nnordhof)
 
-# [Knowledge Base](https://github.com/CSC366/Spring2015-Section-03/wiki/I-Double-L-Eagle-Q&A)
+# [Q&A](https://github.com/CSC366/Spring2015-Section-03/wiki/I-Double-L-Eagle-Q&A)
+
+# [Knowledge Base](https://github.com/CSC366/Spring2015-Section-03/wiki/Knowledge-Base)
