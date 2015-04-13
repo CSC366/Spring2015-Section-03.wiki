@@ -42,6 +42,9 @@
 7. Is this entire consolidation process meant to be completely automated? Or can there be manual changes made in case some areas weren't consolidated in the automated process?  
     It’s not completely automated. Data stewards can be useful. It will be wise to use software to do most of the automation but there will be cases where a human would have to determine what to keep/discard.
 
+8. Are there custom matching rules required? If so, how will we be provided the custom matching rules? Is there a specific way we must implement the custom matching rules?
+    Yes. Rules will be provided by the client in plain English. You must be able to accommodate changes to the rules. e.g. No match may happen without a match on the last name. 
+
 ## Cleansing
 1. Is there any indication of time which might signal as a more trustworthy entry?
 
@@ -61,6 +64,10 @@
 
     Must be stored in a table so audits can be reviewed using queries.
 
+2. Are there design patterns that you can point us toward for strict auditing requirements like the ones in this project?
+
+    There are no specific patterns that you must follow. Feel free to use your creativity.
+
 ## Deliverables
 1. Does our final solution have to be exactly perfect or is there a margin error that is allowed?
  
@@ -71,6 +78,10 @@
 1. If there is data found in only one record (i.e. not disputed by other records), should it always end up in the master record? What if that record seems otherwise unreliable?
 
     Sometimes, there's unreliable sources of data.  If you believe the data is wrong, then it doesn't have to be in the master record.  A log of the removed records should be created for the audit trail.
+
+2. Are there any output requirements for naming columns? Any recommendations of schemes you find versatile?
+
+    The format for the output data will be provided along with the data. It will not be too complicated. 
 
 
 ***
