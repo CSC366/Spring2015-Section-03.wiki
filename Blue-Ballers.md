@@ -15,6 +15,7 @@
             Maybe Last Name, 1st Initial, and DOB is the same, then same person.
 
 * What if the last name has two parts? 
+ - ??
 
 * What is the format of the audit report? Do we need to show the original rows that we decided to merge and then an explanation? Matching function?
  - A SQL table. To show proof of audit, they will be doing a "SELECT * From Audit" that shows which source IDs map to the MDM ids
