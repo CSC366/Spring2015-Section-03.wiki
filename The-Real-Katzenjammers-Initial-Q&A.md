@@ -17,8 +17,7 @@
 6. Is this entire clean up process meant to be completely automated? Or can there be manual changes made in case some areas weren’t cleaned up in the automated process?  
 **Answer:** It’s not completely automated. Data stewards can be useful. It will be wise to use software to do most of the automation but there will be cases where a human would have to determine what to keep/discard.
 
-7. Does our cleaned-up solution have to be exactly perfect or is there a margin error that is allowed?
-Just to be clear, the tools and languages we choose to use in our implementations of each step are completely up to us?  
+7. Does our cleaned-up solution have to be exactly perfect or is there a margin error that is allowed?   
 **Answer:** There is an exact answer key but our outcome doesn’t have to match up exactly. The goal is to be able to justify our final product with audits for each decision. The amount of mistakes are relative to the other teams as well. 
 
 8. Just to be clear, the tools and languages we choose to use in our implementations of each step are completely up to us? For example, if we use scripting langauges for cleansing prior to creation of our load scripts. Or if for whatever reason we decided to use another database for the final master data, would this be allowed?   
