@@ -27,7 +27,7 @@
  - ???
 
 * Is there a pre-defined set of tables that we should be looking at doing? 
- - Specialties will be given to us.
+ - No. Students need to decide on the tables and their relationship. 
 
 * What happens if a provider has more than two specialties?
- - Too bad.
+ - Students are responsible to store all of their specialties. 
