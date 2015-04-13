@@ -2,7 +2,7 @@
 
 * Will there be a date associated with each file provided? This would allow us to trust more recent data.
 
-  * > There will be only one file provided (format TBD) so the date would not be useful in determining trustworthiness. Additionally, a more recent dataset is not inherently more trustworthy.
+> There will be only one file provided (format TBD) so the date would not be useful in determining trustworthiness. Additionally, a more recent dataset is not inherently more trustworthy.
 
 * Are there any known inaccuracies in the data provided?
 
