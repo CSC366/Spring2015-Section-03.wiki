@@ -5,8 +5,8 @@
 ### Attributes:
 * Type - String
 * Name - String
-* Phone Number - String 
-### Individual
+* Phone Number - String
+## Individual
 ### Attributes:
 * Date of Birth - DATE
 * isSoleProvider - String
