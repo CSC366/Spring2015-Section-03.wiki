@@ -3,7 +3,7 @@ Source  (**Type**, **Name**, Mailing Address, Practice Address, Phone, Specialty
 
 Provider  (**Type**, **Name**, Mailing Address, Practice Address, Phone, Specialty)
 
-Individual  (Gender, **Date of Birth**, Sole Proprietor)
+Individual  (Sex, **Date of Birth**, Sole Proprietor)
 
 Organization  (Name)
 
