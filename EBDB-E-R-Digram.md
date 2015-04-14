@@ -2,35 +2,35 @@
 
 # **Entity Sets**
 ## Medical Provider 
-* Attributes:
+### Attributes:
 * Type - String
 * Name - String
 * Phone Number - String
-##Individual
+## Individual
 * Attributes:
 * Date of Birth - DATE
 * isSoleProvider - String
 * Gender - String
-##Organization
+## Organization
 * Attribute:
 * Established 
-#Constraints: 
+# Constraints: 
 * Type is required (“Individual” or “Organization”)
 * Name is required
 
 
-##Speciality
-###Attributes:
+## Speciality
+### Attributes:
 * Code - String
 * Description - String
-##Audit
-###Attribute:
+## Audit
+### Attribute:
 * Audit Number - Integer
 * Date - DATE
 * Comment - String
 * CodeLine - Integer
-##Address
-###Attributes:
+## Address
+### Attributes:
 * Street - String
 * Unit - String
 * City - String 
@@ -38,61 +38,61 @@
 * Post Code - String
 * County - String
 * Country - String
-##Master Providers
-###Attributes:
+## Master Providers
+### Attributes:
 * Type - String
 * Name - String
 * Phone Number - String
-##Master Individual
-###Attribute: 
+## Master Individual
+### Attribute: 
 * Date of Birth - DATE
 * isSoleProvider - String
 * Gender - String
-##Master Organization
-###Attribute:
+## Master Organization
+### Attribute:
 * Established 
-##Cross-walk 
+## Cross-walk 
 
-#Relationship Sets
-##Relationship between: 
-###Crosswalk
+# Relationship Sets
+## Relationship between: 
+### Crosswalk
 * Master Providers and Source Providers
 * No innate attributes
 * Many-to-one
 
-###WorksAt
+### WorksAt
 * Source Providers and Address
 * No innate attributes
 * Many-to-one
-###MasteredWorksAt
+### MasteredWorksAt
 * Master Providers and Address
 * No innate attributes
 * Many-to-one
-###Mailing
+### Mailing
 * Source Providers and Address
 * No innate attributes
 * Many-to-one
-###MasteredMailing
+### MasteredMailing
 * Master Providers and Address
 * No innate attributes
 * Many-to-one
-###Specializes1
+### Specializes1
 * Source Providers and Specialty
 * No innate attributes
 * Many-to-one
-###Specializes2
+### Specializes2
 * Source Providers and Specialty
 * No innate attributes
 * Many-to-one
-###MasteredSpecializes
+### MasteredSpecializes
 * Master Providers and Specialty
 * No innate attributes
 * Many-to-one
 
 
-#Relationship Set constraints:
+# Relationship Set constraints:
 Referential integrity for all relationships.
 
-#Class Hierarchies:
+# Class Hierarchies:
 Individuals and Organizations are both Medical Providers.
 
