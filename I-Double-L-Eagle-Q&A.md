@@ -50,6 +50,3 @@
 * Will numbers be decoded to specialties?  
 
 > A look-up table will be given.
-
-# ER Document
-[ER Document and Diagram](https://docs.google.com/document/d/1cqs0oymana1DFjGQBDR_Ze6Sbr2TO8yyrXJOrGhLhFY/edit?usp=sharing)
