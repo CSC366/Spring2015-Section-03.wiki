@@ -6,6 +6,7 @@
 
 ##Table of Contents##
 [Deliverables](#deliverables)
+[QA Session](#qa-session)
 
 ##Deliverables ##
 ###Lab 2###
@@ -13,6 +14,13 @@
 [E-R Diagram](https://drive.google.com/file/d/0B8XLtgZF2_qObVROU3E5dkN5NDQ/view?usp=sharing)
 
 ##QA Session##
+##Categories##
+[Data & Data Loading Questions](#data--data-loading-questions)
+[Cleansing Questions](#cleansing-questions)
+[Matching Questions](#matching-questions)
+[Survivorship Questions](#survivorship-questions)
+[Other](#other)
+
 ###Data & Data Loading Questions###
 1. Will there be a single flat file provided, or will we be given multiple files for the one time data load? If multiple files are provided, will the source file information need to be present in the audit report?
 
