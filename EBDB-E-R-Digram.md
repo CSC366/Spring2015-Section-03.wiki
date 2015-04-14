@@ -6,7 +6,7 @@
 * Type - String
 * Name - String
 * Phone Number - String 
-## Individual
+### Individual
 ### Attributes:
 * Date of Birth - DATE
 * isSoleProvider - String
