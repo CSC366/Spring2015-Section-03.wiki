@@ -1,3 +1,6 @@
+## E-R Diagram
+
+
 ## Entity Sets  
 1. Source  (**Type**, **Name**, Mailing Address, Practice Address, Phone, Specialty)  
 2. Provider  (**Type**, **Name**, Mailing Address, Practice Address, Phone, Specialty)  
@@ -14,20 +17,20 @@
 ## Relationship Sets
 
 NOTE: relationship is MANY TO MANY unless otherwise specified.  
-1. Crosswalk (Source, Master)  
+1. Crosswalk (**Source**, **Master**)  
 -> Many to one     
-2. Justifies (aggregation of source->master, audit)  
+2. Justifies (aggregation of source->master, **audit**)  
 -> one to one  
-3. Practices At (provider, address)  
+3. Practices At (**provider**, **address**)  
 -> owned by provider  
-4. Mail to (provider, address)  
+4. Mail to (**provider**, **address**)  
 -> owned by provider  
-5. Answers (provider, phone)  
+5. Answers (**provider**, **phone**)  
 -> Owned by Provider  
-6. Mastered S. (Specialties, Master)    
-7. Mastered P. (Provider, Master)  
-8. Mastered Add. (Address, Master)  
-9. Mastered Tel. (Phone, Master)  
-10. Primary (provider, Specialties)   
+6. Mastered S. (**Specialties**, **Master**)    
+7. Mastered P. (**Provider, Master**)  
+8. Mastered Add. (**Address**, **Master**)  
+9. Mastered Tel. (**Phone**, **Master**)  
+10. Primary (**provider**, **Specialties**)   
      -> Many to One  
-11. Secondary (provider, Specialties)  
+11. Secondary (**provider**, **Specialties**)  
