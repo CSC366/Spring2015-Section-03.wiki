@@ -9,4 +9,4 @@
 
 ## [ER Document and Diagram](https://docs.google.com/document/d/1cqs0oymana1DFjGQBDR_Ze6Sbr2TO8yyrXJOrGhLhFY/edit?usp=sharing)
 
-## [Knowledge Base](https://github.com/CSC366/Spring2015-Section-03/wiki/Knowledge-Base)
+## [Real Knowledge Base](https://csc366.github.io/Spring2015-Section-03/)
