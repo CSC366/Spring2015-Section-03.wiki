@@ -41,17 +41,17 @@ Mail to (provider, address)
 
    -> owned by provider
 
-Reaches At (provider, phone)
+Answers (provider, phone)
 
    -> Owned by Provider
 
-Mastered Spec (Specialties, Master)
+Mastered S. (Specialties, Master)
 
-Mastered Provider (Provider, Master)
+Mastered P. (Provider, Master)
 
-Mastered Address (Address, Master)
+Mastered Add. (Address, Master)
 
-Mastered Phone (Phone, Master)  
+Mastered Tel. (Phone, Master)  
 
 Primary (provider, Specialties) 
 
