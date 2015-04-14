@@ -5,7 +5,7 @@
 4. Organization  (**Name**)  
 5. Address  (**Street**, **Unit**, City, Region, **Post Code**, **Country**, County)  
      -> weak  
-6. Specialties  (**Specialty**)  
+6. Specialties  (**ID**)  
 7. Phone  (**Number**)  
      -> weak    
 8. Audit  (**Number**, Date, Audit, Line)  
