@@ -1,4 +1,11 @@
 All your data are massage by us
+***
+## Team
+* Mandy Chan
+* Luis Cuellar
+* Ryan Huang
+* Aaron Koeppel
+* Daniel Williams
 
 ## Q&A Session
 
