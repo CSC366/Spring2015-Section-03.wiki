@@ -24,7 +24,7 @@
  - In whatever host language we choose. We can split the code however we want between SQL and host language.
 
 * What do you want for the extraction of data into a flat format?
- - ???
+ - Did not ask this question. Extracting data to present is done by an audit, which can be shown through our Audit table
 
 * Is there a pre-defined set of tables that we should be looking at doing? 
  - No. Students need to decide on the tables and their relationship. 
