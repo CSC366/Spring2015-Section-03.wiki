@@ -5,8 +5,8 @@
 * Sam Wu
 
 ##Table of Contents##
-[Deliverables](#deliverables)
-[QA Session](#qa-session)
+[Deliverables](#deliverables)<br/>
+[QA Session](#qa-session)<br/>
 
 ##Deliverables ##
 ###Lab 2###
