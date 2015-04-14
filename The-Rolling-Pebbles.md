@@ -6,7 +6,7 @@
 
 ##Deliverables ##
 ###Lab 2###
-[E-R Schema](https://docs.google.com/document/d/1ajHTmN3TMP8QFxj-D3qVeky8_DZZQo8y1aaq-wSMXSo/pub)
+[E-R Schema](https://docs.google.com/document/d/1ajHTmN3TMP8QFxj-D3qVeky8_DZZQo8y1aaq-wSMXSo/pub)<br/>
 [E-R Diagram](https://drive.google.com/file/d/0B8XLtgZF2_qObVROU3E5dkN5NDQ/view?usp=sharing)
 
 ##QA Session##
