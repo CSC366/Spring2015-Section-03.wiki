@@ -3,9 +3,9 @@ Source  (**Type**, **Name**, Mailing Address, Practice Address, Phone, Specialty
 
 Provider  (**Type**, **Name**, Mailing Address, Practice Address, Phone, Specialty)
 
-Person  (Gender, **Date of Birth**, Sole Proprietor)
+Individual  (Gender, **Date of Birth**, Sole Proprietor)
 
-Organization  ()
+Organization  (Name)
 
 Address  (**Street**, **Unit**, City, Region, **Post Code**, **Country**, County)
 
