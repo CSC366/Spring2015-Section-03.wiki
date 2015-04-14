@@ -4,6 +4,9 @@
 * Nicole Martin
 * Sam Wu
 
+##Table of Contents##
+[[Deliverables|Deliverables]]
+
 ##Deliverables ##
 ###Lab 2###
 [E-R Schema](https://docs.google.com/document/d/1ajHTmN3TMP8QFxj-D3qVeky8_DZZQo8y1aaq-wSMXSo/pub)<br/>
