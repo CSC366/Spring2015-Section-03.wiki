@@ -5,16 +5,16 @@
 ### Attributes:
 * Type - String
 * Name - String
-* Phone Number - String
+* Phone Number - String 
 ## Individual
-* Attributes:
+### Attributes:
 * Date of Birth - DATE
 * isSoleProvider - String
 * Gender - String
 ## Organization
-* Attribute:
+### Attribute:
 * Established 
-# Constraints: 
+Constraints: 
 * Type is required (“Individual” or “Organization”)
 * Name is required
 
