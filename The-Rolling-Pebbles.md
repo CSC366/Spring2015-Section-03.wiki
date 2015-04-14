@@ -5,7 +5,7 @@
 * Sam Wu
 
 ##Table of Contents##
-[[Deliverables|#deliverables]]
+[Deliverables](#deliverables)
 
 ##Deliverables ##
 ###Lab 2###
