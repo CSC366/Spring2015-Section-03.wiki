@@ -36,3 +36,6 @@
 * Are there any output requirements for naming columns? Any recommendations of schemes you find versatile?
 
 > The format for the output data will be provided along with the data. It will not be too complicated. 
+
+# Submissions
+ER Database model: https://docs.google.com/document/d/1Dqkxi79R_T_fN-Tp_nyNP4MvWRcU6hUxKkHzpfZ8IXs/edit?usp=sharing
