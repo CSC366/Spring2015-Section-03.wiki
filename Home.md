@@ -19,4 +19,5 @@
 ***
 
 **[Knowledge Base](https://github.com/CSC366/Spring2015-Section-03/wiki/Knowledge-Base)**
+**[New Knowledge Base](http://csc366.github.io/Spring2015-Section-03/)**
 
