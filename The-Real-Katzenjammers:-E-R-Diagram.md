@@ -28,6 +28,6 @@ NOTE: relationship is MANY TO MANY unless otherwise specified.
 7. Mastered P. (Provider, Master)  
 8. Mastered Add. (Address, Master)  
 9. Mastered Tel. (Phone, Master)  
-10. Primary (provider, Specialties) 
+10. Primary (provider, Specialties)   
      -> Many to One  
 11. Secondary (provider, Specialties)  
