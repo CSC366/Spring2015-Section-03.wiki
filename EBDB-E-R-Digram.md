@@ -1,5 +1,5 @@
 # Entity-Relation Diagram and Information
-![E-R Diagram](http://i.imgur.com/yMo9xSr.jpg)
+![E-R Diagram](http://i.imgur.com/2i99WAT.jpg)
 
 [Diagram](https://drive.google.com/file/d/0BxSsXWxuN0UkeHpqYVplOHNMZms/view?usp=sharing)
 
