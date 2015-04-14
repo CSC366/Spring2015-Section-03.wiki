@@ -1,6 +1,12 @@
-<a name="lab2"/>
-#Database Design (Lab 2)
+This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki/Rogaine-Solutions)'s document for Lab 2 : Database requirements and design
 
+**Team Members**
+ * Mandy Chan
+ * Luis Cuellar
+ * Ryan Huang
+ * Aaron Koeppel
+ * Daniel Williams
+ 
 ##Contents
  * [Entity Sets](#lab2-es)
  * [Relationship Sets](#lab2-rs)
@@ -103,8 +109,8 @@
 ##Class Hierarchies/Aggregates
 
  * Provider
-   * Individuals
-   * Organizations
+   * Individuals *is a provider*
+   * Organizations *is a provider*
 
 <a name="lab2-erd"/>
 ##ER Diagram
