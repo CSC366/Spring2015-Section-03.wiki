@@ -1,3 +1,9 @@
+# Design documentation
+
+[Design Document](https://docs.google.com/document/d/1c0X70wzcZlCE8Ybh0Vc2pkDkWXUv8B-Frt9-sfFxZSs/edit?usp=sharing)
+
+[Entity-Relationship Diagram](https://drive.google.com/a/enoteway.com/file/d/0B_AOT6kRpGFJT0oyZExqeFY1Rmc/view?usp=sharing)
+
 # Q/A Session
 
 * How does database modeling relate to Master Data Management? A few input data entries can spin off into separate tables fairly easily: like the list of organizations/individuals and specialties. Are there any other input data attributes that could be placed into a separate table?
