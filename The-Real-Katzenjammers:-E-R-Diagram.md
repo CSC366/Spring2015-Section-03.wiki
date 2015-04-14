@@ -1,25 +1,15 @@
 ## Entity Sets  
-Source  (**Type**, **Name**, Mailing Address, Practice Address, Phone, Specialty)
-
-Provider  (**Type**, **Name**, Mailing Address, Practice Address, Phone, Specialty)
-
-Individual  (Sex, **Date of Birth**, Sole Proprietor)
-
-Organization  (Name)
-
-Address  (**Street**, **Unit**, City, Region, **Post Code**, **Country**, County)
-
-   -> weak
-
-Specialties  (**Specialty**)
-
-Phone  (**Number**)
-
-   -> weak
-
-Audit  (**Number**, Date, Audit, Line)
-
-Master  (**Number**, **Type**, **Name**, Mailing Address, Practice Address, Phone, Specialty)
+Source  (**Type**, **Name**, Mailing Address, Practice Address, Phone, Specialty)  
+Provider  (**Type**, **Name**, Mailing Address, Practice Address, Phone, Specialty)  
+Individual  (Sex, **Date of Birth**, Sole Proprietor)  
+Organization  (**Name**)  
+Address  (**Street**, **Unit**, City, Region, **Post Code**, **Country**, County)  
+   -> weak  
+Specialties  (**Specialty**)  
+Phone  (**Number**)  
+   -> weak    
+Audit  (**Number**, Date, Audit, Line)  
+Master  (**Number**, **Type**, **Name**, Mailing Address, Practice Address, Phone, Specialty)  
 
 ## Relationship Sets
 
