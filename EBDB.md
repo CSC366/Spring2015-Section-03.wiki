@@ -6,7 +6,7 @@
 * Joey Wilson
 
 #E-R Diagram
-[Diagram and Info ](https://github.com/CSC366/Spring2015-Section-03/wiki/EBDB-E-R-Digram)
+[Diagram and Info ](https://github.com/CSC366/Spring2015-Section-03/wiki/EBDB-Entity-Relation-Diagram)
 
 # Q/A Session
 
