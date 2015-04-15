@@ -63,6 +63,6 @@ Q: What should the audit log consist of?
 A: Who/what/when/where/why.
 
 ---
-## [Design](https://github.com/CSC366/Spring2015-Section-03/wiki/To-Be-Determined:-Database-Model-Document)
+## [Database Design](https://github.com/CSC366/Spring2015-Section-03/wiki/To-Be-Determined:-Database-Model-Document)
 ---
 ![TBD Beer. ](http://i.imgur.com/5PnTREt.png)
