@@ -23,7 +23,7 @@
 Changelog:
 * Made MasterMedicalProviders have same individual and organization hierarchy as our mapped MedicalProviders
 * Secondary specialty is now M to 1 for source data; Primary specialty is now M to M for master data
-* Address and Phone relationships with MedicalProviders are now 1 to 1, with MasterMedicalProviders are now 1 to M
+* Address and Phone relationships with MedicalProviders are now 1 to 1, with MasterMedicalProviders are now M to 1
 * Address now has "type" as a discriminating attribute
 * Consistent labeling of date of birth
 * Add participation constraint on MedicalProviders for its relationship with RawData; also add for MasterMedicalProviders for its relationship with MedicalProviders
