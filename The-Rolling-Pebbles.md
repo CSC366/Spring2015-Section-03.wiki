@@ -10,11 +10,24 @@
 
 ##Deliverables ##
 ##Labs##
-[Lab 2](#lab-2)
+[Lab 2](#lab-2)<br/>
+[Lab 3](#lab-3)<br/>
 
 ###Lab 2###
 [E-R Schema](https://docs.google.com/document/d/1ajHTmN3TMP8QFxj-D3qVeky8_DZZQo8y1aaq-wSMXSo/pub)<br/>
 [E-R Diagram](https://drive.google.com/file/d/0B8XLtgZF2_qObVROU3E5dkN5NDQ/view?usp=sharing)<br/>
+
+###Lab 3###
+[E-R Schema](https://docs.google.com/document/d/1VPR32oFl7aYygdoxw6bgFAx5KjIlMcBWj3SJQWjnOMg/pub)<br/>
+<strike>[E-R Diagram]()</strike><br/>
+Changelog:
+* Made MasterMedicalProviders have same individual and organization hierarchy as our mapped MedicalProviders
+* Secondary specialty is now M to 1 for source data; Primary specialty is now M to M for master data
+* Address and Phone relationships with MedicalProviders are now 1 to 1
+* Address now has "type" as a discriminating attribute
+* Consistent labeling of date of birth
+* Add participation constraint on MedicalProviders for its relationship with RawData; also add for MasterMedicalProviders for its relationship with MedicalProviders
+
 
 ##QA Session##
 ##Categories##
