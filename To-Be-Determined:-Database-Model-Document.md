@@ -47,27 +47,27 @@ Date of Birth
 +Country+
 
 **Specialty:**
-+Specialty Code+, 
-Name
++Specialty Code+:number, 
+Name:string
 
 **Master:**
-+MDM ID+, 
-Type, 
-Name, 
-Gender, 
-Date of Birth, 
-Is Sole Proprietor, 
-Mailing Address, 
-Practice Address, 
-Phone, 
-Specialty
++MDM ID+:number, 
+Type:string, 
+Name:string, 
+Gender:string, 
+Date of Birth:timestamp, 
+Is Sole Proprietor:boolean, 
+Mailing Address:string, 
+Practice Address:string, 
+Phone:string, 
+Specialty:string
 
 **Audit:**
-+Audit ID+, 
-Source ID, 
-MDM ID, 
-Justification, 
-Timestamp
++Audit ID+:number, 
+Source ID:number, 
+MDM ID:number, 
+Justification:string, 
+Timestamp:time
 
 ## Relationship Sets ##
 
