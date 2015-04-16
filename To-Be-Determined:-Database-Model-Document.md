@@ -10,41 +10,41 @@ Ian Kingsbury
 ## Entity Sets ##
 
 **Source:**
-+Source ID+, 
-Type, 
-Name, 
-Gender, 
-Date of Birth, 
-Is Sole Proprietor, 
-Mailing Address, 
-Practice Address, 
-Phone, 
-Specialty
++Source ID+:number, 
+Type:string, 
+Name:string, 
+Gender:string, 
+Date of Birth:date, 
+Is Sole Proprietor:{true, false}, 
+Mailing Address:string, 
+Practice Address:string, 
+Phone:string, 
+Specialty:string
 
 
 **Provider:**
-+Source ID+, 
-Type, 
-Name, 
-Is Sole Proprietor, 
-Phone
++Source ID+:number, 
+Type:string, 
+Name:string, 
+Is Sole Proprietor:{true, false}, 
+Phone:string
 
 **Individual:**
-+Source ID+, 
-Gender, 
-Date of Birth
++Source ID+:number, 
+Gender:string, 
+Date of Birth:date
 
 **Organization:**
-+Source ID+
++Source ID+:number
 
 **Location:**
-+Street+, 
-+Unit+, 
-+City+, 
-+Region+, 
-+Post Code+, 
-+County+, 
-+Country+
++Street+:string, 
++Unit+:string, 
++City+:string, 
++Region+:string, 
++Post Code+:string, 
++County+:string, 
++Country+:string
 
 **Specialty:**
 +Specialty Code+:number, 
@@ -55,7 +55,7 @@ Name:string
 Type:string, 
 Name:string, 
 Gender:string, 
-Date of Birth:timestamp, 
+Date of Birth:date, 
 Is Sole Proprietor:boolean, 
 Mailing Address:string, 
 Practice Address:string, 
@@ -91,4 +91,4 @@ Entity sets **Individual** and **Organization** are types of **Provider**.
 
 
 ## Design E-R Diagram ##
-!http://i.imgur.com/hCuF1Zn.png!
+![](http://i.imgur.com/6Kve6nw.png)
