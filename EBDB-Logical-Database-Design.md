@@ -9,6 +9,9 @@
   * Is Sole Proprietor
   * Gender
   * Established
+  * Primary Specialty
+  * Secondary Specialty
+  * Attributes Primary Specialty and Secondary Specialty are foreign keys referencing table Specialties
   * Primary Key is SourceId
 
 * Addresses
@@ -29,3 +32,6 @@
   * Primary key is Number
 
 * Specialties
+  * Code
+  * Description
+  * Primary key is Code
