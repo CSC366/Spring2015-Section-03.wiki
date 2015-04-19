@@ -58,6 +58,7 @@
     * Comment
     * Code Line
     * Active
+  * Primary key is Audit Number
 
 * Phone Numbers
   * Attributes
@@ -80,3 +81,29 @@
   * Attribute MasterId is a foreign key referencing table Mastered Providers
   * Primary Key is MasterId and Specialty Code
 
+* MasteredWorksAt 
+  * Attributes
+    * MasterId
+    * SourceId
+    * Type
+  * Attribute MasterId is a foreign key referencing table Mastered Providers.
+  * Attribute SourceId is a foreign key referencing table Source Providers.
+  * Primary Key is MasterId, SourceId, and Type
+
+* ReceivesMasteredMailAt
+  * Attributes
+     * MasterId
+     * SourceId
+     * Type
+  * Attribute MasterId is a foreign Key referencing table Mastered Providers.
+  * Attribute SourceId is a foreign Key referencing table Source Providers.
+ * Primary key is MasterId, SourceId, and Type.
+
+* Changes
+  * Attributes
+    * Audit Number
+    * MasterId
+    * SourceId
+  * Attribute Audit Number is a foreign key referencing table Audits.
+  * Attribute MasterId is a foreign key referencing table Mastered Providers.
+  * Attribute SourceId is a foreign key referencing table Source Providers.
