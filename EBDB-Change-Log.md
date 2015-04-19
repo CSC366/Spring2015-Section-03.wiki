@@ -2,9 +2,9 @@
 
 Change Log
 
-Changed MasteredSpecializes1 to many-to-many.
-Changed MasteredSpecializes2 to many-to-many.
-Changed MasteredWorksAt to many-to-many.
-Changed RecievedMasteredMailAt to many-to-many.
-Moved MasteredProviders’s Phone number to a separate entity Phone Numbers.
-Created a many-to-many relationship (MasteredHasPhone) between MasteredProviders and Phone Numbers.
+*Changed MasteredSpecializes1 to many-to-many.
+*Changed MasteredSpecializes2 to many-to-many.
+*Changed MasteredWorksAt to many-to-many.
+*Changed RecievedMasteredMailAt to many-to-many.
+*Moved MasteredProviders’s Phone number to a separate entity Phone Numbers.
+*Created a many-to-many relationship (MasteredHasPhone) between MasteredProviders and Phone Numbers.
