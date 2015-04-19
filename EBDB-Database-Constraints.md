@@ -9,3 +9,4 @@
 
 ### Relationship Constraints
 * All relationships must have referential integrity. 
+* Participation constraint between master providers and source providers.
