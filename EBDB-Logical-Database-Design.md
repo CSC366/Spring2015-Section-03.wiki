@@ -1,5 +1,7 @@
 ### Logical Database Design
 
+[SQL DDL Commands](https://docs.google.com/document/d/1R9njwdAO8NQpCtBSVx1SLYxAcMfzWOWGapwPL_OhYds/edit?usp=sharing)
+
 * Source Providers
   * Attributes
     * SourceId
@@ -107,3 +109,5 @@
   * Attribute Audit Number is a foreign key referencing table Audits.
   * Attribute MasterId is a foreign key referencing table Mastered Providers.
   * Attribute SourceId is a foreign key referencing table Source Providers.
+
+SQL should be able to handle all our constraints.
