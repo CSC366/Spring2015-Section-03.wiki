@@ -5,8 +5,14 @@
 * Kevin Tom
 * Joey Wilson
 
-#E-R Diagram
-[Diagram and Info ](https://github.com/CSC366/Spring2015-Section-03/wiki/EBDB-Entity-Relation-Diagram)
+# E-R Diagram
+[Diagram and Info](https://github.com/CSC366/Spring2015-Section-03/wiki/EBDB-Entity-Relation-Diagram)
+
+# Change Log
+
+#Database Constraints
+
+#Logical Database Design
 
 # Q/A Session
 
