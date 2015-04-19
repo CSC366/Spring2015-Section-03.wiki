@@ -31,11 +31,6 @@
   * Attribute SourceId is a foreign key referencing table Source Providers.
   * Primary key is SourceId and Type.
 
-* Phone Numbers
-  * Attributes
-    * Number
-  * Primary key is Number
-
 * Specialties
   * Attributes
     * Code
