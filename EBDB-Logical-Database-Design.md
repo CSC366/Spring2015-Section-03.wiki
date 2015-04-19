@@ -9,8 +9,9 @@
   * Is Sole Proprietor
   * Gender
   * Established
+  * Primary Key is SourceId
 
-* Addressess
+* Addresses
   * SourceId
   * Type
   * Street
@@ -20,3 +21,5 @@
   * Post Code
   * Unit
   * Region 
+  * Attribute SourceId is a foreign key referencing table Source Providers.
+  * Primary key is SourceId and Type.
