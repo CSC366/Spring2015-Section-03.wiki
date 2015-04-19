@@ -12,6 +12,7 @@
 [Change Log] (https://github.com/CSC366/Spring2015-Section-03/wiki/EBDB-Change-Log)
 
 ## Database Constraints
+[Database Constraints] (https://github.com/CSC366/Spring2015-Section-03/wiki/EBDB-Database-Constraints)
 
 ## Logical Database Design
 
