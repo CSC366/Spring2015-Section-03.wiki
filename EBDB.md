@@ -9,6 +9,7 @@
 [Diagram and Info](https://github.com/CSC366/Spring2015-Section-03/wiki/EBDB-Entity-Relation-Diagram)
 
 # Change Log
+[Change Log] (https://github.com/CSC366/Spring2015-Section-03/wiki/EBDB-Change-Log)
 
 #Database Constraints
 
