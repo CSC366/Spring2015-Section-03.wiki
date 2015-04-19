@@ -1,4 +1,4 @@
-# Database Constraints
+### Database Constraints
 
 * Each Provider Must have a name and type.
 * Gender is Male, Female, or Null.
@@ -6,5 +6,5 @@
 * Sole Proprietor is Yes, No, or Null.
 * Country name is a full name, not an ISO code.
 
-## Relationship Constraints
+### Relationship Constraints
 * All tables must have referential integrity. 
