@@ -1,21 +1,21 @@
-# Members
+## Members
 * Christian Perry
 * Alec Cheung
 * Pate Cobb 
 * Kevin Tom
 * Joey Wilson
 
-# E-R Diagram
+## E-R Diagram
 [Diagram and Info](https://github.com/CSC366/Spring2015-Section-03/wiki/EBDB-Entity-Relation-Diagram)
 
-# Change Log
+## Change Log
 [Change Log] (https://github.com/CSC366/Spring2015-Section-03/wiki/EBDB-Change-Log)
 
-#Database Constraints
+## Database Constraints
 
-#Logical Database Design
+## Logical Database Design
 
-# Q/A Session
+## Q/A Session
 
 1. Since the judgements on what make up the "best" data are left to our discretion, do we just arbitrarily choose the best data? (Ex. Dr. Ozwald is the "best" version between Oz, Ozzy, and Ozwald).          
 **Answer:** Its up to our discretion, but give a description of how we came to our decisions.
