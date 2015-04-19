@@ -1,5 +1,5 @@
-# Entity-Relation Diagram and Information need to update diagram
-![E-R Diagram](http://i.imgur.com/9N3dVsY.jpg)
+# Entity-Relation Diagram and Information
+![E-R Diagram](http://i.imgur.com/20vXnzZ.jpg)
 
 
 [E-R Diagram Draw.io Source] (https://drive.google.com/file/d/0BxCp7Z6zPsgIUElONHpuYUI2NUk/view?usp=sharing)
