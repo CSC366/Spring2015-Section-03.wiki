@@ -7,4 +7,4 @@
 * Country name is a full name, not an ISO code.
 
 ### Relationship Constraints
-* All tables must have referential integrity. 
+* All relationships must have referential integrity. 
