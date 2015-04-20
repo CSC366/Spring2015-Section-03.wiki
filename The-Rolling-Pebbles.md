@@ -19,7 +19,7 @@
 
 ###Lab 3###
 [E-R Schema](https://docs.google.com/document/d/1VPR32oFl7aYygdoxw6bgFAx5KjIlMcBWj3SJQWjnOMg/pub)<br/>
-<strike>[E-R Diagram]()</strike><br/>
+[E-R Diagram](https://drive.google.com/file/d/0B8XLtgZF2_qOeWdmM2hCNlA2VVk/view?usp=sharing)<br/>
 Changelog:
 * Made MasterMedicalProviders have same individual and organization hierarchy as our mapped MedicalProviders
 * Secondary specialty is now M to 1 for source data; Primary specialty is now M to M for master data
