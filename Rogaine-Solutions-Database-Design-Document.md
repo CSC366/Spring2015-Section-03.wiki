@@ -19,61 +19,59 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
 
 ###Providers
 
- * Type
- * Name
- * **SourceID**
+ * Type `String`
+ * Name `String`
+ * **SourceID** `int`?
 
 ###Individuals
 
- * Gender
- * Date of Birth
+ * Gender `char(1)`
+ * Date of Birth `DateTime`
 
 *Weak Entity: Identified by class hierarchy*
 
 ###Organizations
 
- * Established
+ * Established `DateTime`
 
 *Weak Entity: Identified by class hierarchy*
 
 ###Specialties
 
- * **Name/ID**
- * Description
+ * **Name/ID** `String`
+ * Description `text`
 
 ###Locations
 
- * **Street**
- * **Unit**
- * **City**
- * **Region**
- * **Postal Code**
- * **County**
- * **Country**
+ * **Street** `String`
+ * **Unit** `String`
+ * **City** `String`
+ * **Region** `String`
+ * **Postal Code** `String`
+ * **County** `String`
+ * **Country** `String`
 
 ###ContactInfo
 
- * Phone Number
+ * Phone Number `String`
 
 *Weak Entity: Identified by Call*
 
 ###AuditRecords
 
- * **Provider**
  * Explanation
- * **Master Key**
 
 ###Master
- * **MasterKey**
- * Type
- * Name
- * Gender
- * DOB
- * Is Sole Proprietor
- * Mailing Address
- * Practice Address
- * Phone
- * Specialty
+ * **MasterKey** `int`
+ * Type `String`
+ * Name `String`
+ * Gender `char(1)`
+ * DOB `DateTime`
+ * Is Sole Proprietor `boolean`
+ * Mailing Address `String`
+ * Practice Address `String`
+ * Phone `String`
+ * Specialty `String`
 
 <a name="lab2-rs"/>
 ##Relationship Sets
@@ -115,4 +113,4 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
 <a name="lab2-erd"/>
 ##ER Diagram
 
-![ER Diagram](http://i.imgur.com/9ItcD5U.jpg)
+![ER Diagram](http://i.imgur.com/Oj1rouP.png)
