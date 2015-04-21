@@ -29,3 +29,4 @@ NOTE: relationship is MANY TO MANY unless otherwise specified.
 10. Primary (**provider**, **Specialties**)   
      -> Many to One  
 11. Secondary (**provider**, **Specialties**)  
+12. Equivalence (**provider**,**source**) 
