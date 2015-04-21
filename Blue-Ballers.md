@@ -37,3 +37,6 @@
 
 * What happens if a provider has more than two specialties?
  - Students are responsible to store all of their specialties. 
+
+# Database Constraints
+* Our data would have SourceId, Name, and Type for each row of data.
