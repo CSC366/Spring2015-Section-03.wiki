@@ -1,3 +1,6 @@
+# Database Constraints
+* Our data would have SourceId, Name, and Type for each row of data.
+
 # Design documentation
 
 [Design Document](https://docs.google.com/document/d/1c0X70wzcZlCE8Ybh0Vc2pkDkWXUv8B-Frt9-sfFxZSs/edit?usp=sharing)
@@ -37,6 +40,3 @@
 
 * What happens if a provider has more than two specialties?
  - Students are responsible to store all of their specialties. 
-
-# Database Constraints
-* Our data would have SourceId, Name, and Type for each row of data.
