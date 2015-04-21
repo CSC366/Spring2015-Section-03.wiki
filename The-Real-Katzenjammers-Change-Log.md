@@ -10,4 +10,4 @@ ER Diagram modified. Address Entity changed from weak entity set to strong Entit
 
 ## April 20
 
-ER Diagram Wiki page modified to correctly reflect changes made to ER Diagram on April 20.
+ER Diagram Wiki page modified. Now correctly reflects changes made to ER Diagram on April 20.
