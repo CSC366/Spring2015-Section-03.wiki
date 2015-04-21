@@ -28,13 +28,11 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
  * Gender `char(1)`
  * Date of Birth `DateTime`
 
-*Weak Entity: Identified by class hierarchy*
 
 ###Organizations
 
  * Established `DateTime`
 
-*Weak Entity: Identified by class hierarchy*
 
 ###Specialties
 
@@ -55,7 +53,6 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
 
  * Phone Number `String`
 
-*Weak Entity: Identified by Call*
 
 ###AuditRecords
 
@@ -86,6 +83,8 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
 
  * **Participating Sets** : Provider, ContactInfo
  * **Multiplicity** : One-To-One
+
+*Weak Entity: identified by Provider-ContactInfo relationship*
 
 ###HasSpecialty
 
