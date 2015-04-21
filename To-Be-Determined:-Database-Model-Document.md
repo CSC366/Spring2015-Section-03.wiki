@@ -38,13 +38,14 @@ Date of Birth:date
 +Source ID+:number
 
 **Location:**
-+Street+:string, 
-+Unit+:string, 
-+City+:string, 
-+Region+:string, 
-+Post Code+:string, 
-+County+:string, 
-+Country+:string
+Source ID:number,
+Street:string, 
+Unit:string, 
+City:string, 
+Region:string, 
+Post Code:string, 
+County:string, 
+Country:string
 
 **Specialty:**
 +Specialty Code+:number, 
