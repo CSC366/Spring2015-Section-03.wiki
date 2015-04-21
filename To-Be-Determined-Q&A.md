@@ -10,7 +10,7 @@
 * Will some phone numbers include country codes?
 * Will some phone numbers leave the area code out, just 7 digits given?
 
-
+---
 Q: When we receive the data, will the Extract and Transformation processes already been done from the ETL (first step)? 
 
 A: It’s been done on the client side, but we have to do our own to get it into our database.
