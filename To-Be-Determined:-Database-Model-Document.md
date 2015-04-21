@@ -94,7 +94,5 @@ Entity sets **Individual** and **Organization** are types of **Provider**.
 
 
 ## Design E-R Diagram ##
-![](http://i.imgur.com/6Kve6nw.png)
-
 ---
 ![TBD Beer. ](http://i.imgur.com/TYAtRBi.png)
