@@ -88,6 +88,8 @@ no clarifying attributes
 no clarifying attributes
 
 ## Class Hierarchies ##
+h1 h2 h3
+h1 h2 h3
 Entity sets **Individual** and **Organization** are types of **Provider**.
 
 
@@ -95,4 +97,4 @@ Entity sets **Individual** and **Organization** are types of **Provider**.
 ![](http://i.imgur.com/6Kve6nw.png)
 
 ---
-![TBD Beer. ](http://i.imgur.com/5PnTREt.png)
+![TBD Beer. ](http://i.imgur.com/TYAtRBi.png)
