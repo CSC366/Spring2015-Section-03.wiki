@@ -39,3 +39,5 @@
 
 # Submissions
 ER Database model: https://docs.google.com/document/d/1Dqkxi79R_T_fN-Tp_nyNP4MvWRcU6hUxKkHzpfZ8IXs/edit?usp=sharing
+
+Updated ER Database model: https://docs.google.com/document/d/17GTV0n_z7dBF5S0TVAf-Ya7emz_Ko91Ogdh5dE3ld6A/edit?usp=sharing
