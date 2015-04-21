@@ -72,7 +72,7 @@ Timestamp:time
 
 ## Relationship Sets ##
 
-**Specializes In (Many-to-Many[0..2]):**
+**Specializes In (Many-to-Many):**
 is Primary
 
 **Located At (Many-to-Many):**
