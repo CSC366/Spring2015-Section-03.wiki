@@ -13,5 +13,5 @@
 * [Real Knowledge Base](https://csc366.github.io/Spring2015-Section-03/)
 
 ## Lab 3
-* [ER Document and Diagram - Revisions](https://docs.google.com/document/d/1cqs0oymana1DFjGQBDR_Ze6Sbr2TO8yyrXJOrGhLhFY/edit?usp=sharing)
+* [ER Document and Diagram - Revisions](https://docs.google.com/document/d/1saiKJvm6FTNg-sCEExnU6nQEQsuV3YWfewVqbFuT654/edit?usp=sharing)
 * [Change log](https://docs.google.com/document/d/1Jyn1l_rY3-55e6z8-OmR-tPCC4o4IGm9Y8Tqw-dm1bY/edit?usp=sharing)
