@@ -64,3 +64,6 @@ A: There’s no requirement to restore area codes.
 Q: What should the audit log consist of?
 
 A: Who/what/when/where/why.
+
+---
+![TBD Beer. ](http://i.imgur.com/5PnTREt.png)
