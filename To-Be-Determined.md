@@ -7,7 +7,9 @@
 
 
 ---
-## [Database Design](https://github.com/CSC366/Spring2015-Section-03/wiki/To-Be-Determined:-Database-Model-Document)
+## [Database Model](https://github.com/CSC366/Spring2015-Section-03/wiki/To-Be-Determined:-Database-Model-Document)
+
+## [Logical Database Design](https://github.com/CSC366/Spring2015-Section-03/wiki/To-Be-Determined-Logical-Database-Design)
 
 ## [Constraints](https://github.com/CSC366/Spring2015-Section-03/wiki/To-Be-Determined-Constraints)
 
