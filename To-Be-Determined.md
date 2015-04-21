@@ -64,7 +64,9 @@ A: Who/what/when/where/why.
 
 ---
 ## [Database Design](https://github.com/CSC366/Spring2015-Section-03/wiki/To-Be-Determined:-Database-Model-Document)
+
 ---
 ## [Changelog](https://github.com/CSC366/Spring2015-Section-03/wiki/To-Be-Determined-Changelog)
+
 ---
 ![TBD Beer. ](http://i.imgur.com/5PnTREt.png)
