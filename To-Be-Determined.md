@@ -16,4 +16,7 @@
 ## [Q&A](https://github.com/CSC366/Spring2015-Section-03/wiki/To-Be-Determined-Q&A)
 
 ---
+## [Constraints](https://github.com/CSC366/Spring2015-Section-03/wiki/To-Be-Determined-Constraints)
+
+---
 ![TBD Beer. ](http://i.imgur.com/5PnTREt.png)
