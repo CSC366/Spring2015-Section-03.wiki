@@ -21,6 +21,7 @@
 [E-R Schema](https://docs.google.com/document/d/1VPR32oFl7aYygdoxw6bgFAx5KjIlMcBWj3SJQWjnOMg/pub)<br/>
 [E-R Diagram](https://drive.google.com/file/d/0B8XLtgZF2_qOeWdmM2hCNlA2VVk/view?usp=sharing)<br/>
 Changelog:
+* MedicalProviders's Type and Name are no longer discriminating attributes
 * Made MasterMedicalProviders have same individual and organization hierarchy as our mapped MedicalProviders
 * Secondary specialty is now M to 1 for source data; Primary specialty is now M to M for master data
 * Address and Phone relationships with MedicalProviders are now 1 to 1, with MasterMedicalProviders are now M to 1
