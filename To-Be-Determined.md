@@ -6,6 +6,14 @@
 * Brandon Leventhal
 * Ian Kingsbury
 
+
+---
+## [Database Design](https://github.com/CSC366/Spring2015-Section-03/wiki/To-Be-Determined:-Database-Model-Document)
+
+---
+## [Changelog](https://github.com/CSC366/Spring2015-Section-03/wiki/To-Be-Determined-Changelog)
+
+---
 ## [Q&A](https://github.com/CSC366/Spring2015-Section-03/wiki/To-Be-Determined-Q&A)
 
 Q: When we receive the data, will the Extract and Transformation processes already been done from the ETL (first step)? 
@@ -61,12 +69,6 @@ A: There’s no requirement to restore area codes.
 Q: What should the audit log consist of?
 
 A: Who/what/when/where/why.
-
----
-## [Database Design](https://github.com/CSC366/Spring2015-Section-03/wiki/To-Be-Determined:-Database-Model-Document)
-
----
-## [Changelog](https://github.com/CSC366/Spring2015-Section-03/wiki/To-Be-Determined-Changelog)
 
 ---
 ![TBD Beer. ](http://i.imgur.com/5PnTREt.png)
