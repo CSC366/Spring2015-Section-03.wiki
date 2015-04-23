@@ -15,5 +15,6 @@ Google Drive Viewable Link: [E-R Model Redesign](https://drive.google.com/open?i
 
 # List of Constraints
 # Logical Database Design Document
+Google Drive Viewable Link: [Logical Database Design Document](https://drive.google.com/open?id=19SplTlrVqrzsrfTWyA9bxlICevU5Pv9nmRi71FpwnTI&authuser=0)
 # DDL Commands to Build Tables
 # DDL Commands to Delete Tables
