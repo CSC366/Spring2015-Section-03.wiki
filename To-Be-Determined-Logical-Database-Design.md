@@ -26,13 +26,13 @@
 - _Name_ : varchar
 
 ### Master
-- _MDMID_ : number (PK)
-- _TypeSourceID_ : number (FK -> Provider.SourceID)
-- _NameSourceID_ : number (FK -> Provider.SourceID)
-- _GenderSourceID_ : number (FK -> Provider.SourceID)
-- _PhoneSourceID_ : number (FK -> Provider.SourceID)
-- _DateOfBirthSourceID_ : number (FK -> Provider.SourceID)
-- _IsSoleProprietorSourceID_ : number (FK -> Provider.SourceID)
+- _MDMID_ : int (PK)
+- _TypeSourceID_ : int (FK -> Provider.SourceID)
+- _NameSourceID_ : int (FK -> Provider.SourceID)
+- _GenderSourceID_ : int (FK -> Provider.SourceID)
+- _PhoneSourceID_ : int (FK -> Provider.SourceID)
+- _DateOfBirthSourceID_ : int (FK -> Provider.SourceID)
+- _IsSoleProprietorSourceID_ : int (FK -> Provider.SourceID)
 
 ### Audit
 - _AuditID_ : int (PK)
