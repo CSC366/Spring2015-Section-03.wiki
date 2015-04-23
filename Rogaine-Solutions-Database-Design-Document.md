@@ -1,4 +1,4 @@
-This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki/Rogaine-Solutions)'s document for Lab 2 : Database requirements and design
+This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki/Rogaine-Solutions)'s document for Lab 2 and 3 : Database requirements and design with revisions
 
 **Team Members**
  * Mandy Chan
@@ -9,9 +9,12 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
  
 ##Contents
  * [Entity Sets](#lab2-es)
+ * [Entity Tables](#lab2-et)
  * [Relationship Sets](#lab2-rs)
+ * [Relationship Tables](#lab2-rt)
  * [Class Hierarchies/Aggregates](#lab2-cha)
  * [ER Diagram](#lab2-erd)
+ * [SQL DDL Commands](#lab2-sql)
 
 <a name="lab2-es"/>
 ##Entity Sets
@@ -21,7 +24,7 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
 
  * Type `String`
  * Name `String`
- * **SourceID** `int`?
+ * **MasterID** `int`
 
 ###Individuals
 
@@ -58,8 +61,8 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
 
  * Explanation
 
-###Master
- * **MasterKey** `int`
+###Source
+ * **sourceID** `int`
  * Type `String`
  * Name `String`
  * Gender `char(1)`
@@ -82,16 +85,13 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
 ###Call
 
  * **Participating Sets** : Provider, ContactInfo
- * **Multiplicity** : One-To-One
-
-*Weak Entity: identified by Provider-ContactInfo relationship*
+ * **Multiplicity** : Many-to-Many
 
 ###HasSpecialty
 
  * **Participating Sets** : Provider, Specialty
  * **Multiplicity** : Many-To-Many
  * **Attributes** : Type
- * **Addtional Constraints** : At most one primary speciality per Organization
 
 ###Involves
 
@@ -100,7 +100,7 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
 
 ###MapsTo
 
- * **Participating Sets** : AuditRecords, Master
+ * **Participating Sets** : AuditRecords, Source
 
 <a name="lab2-cha"/>
 ##Class Hierarchies/Aggregates
