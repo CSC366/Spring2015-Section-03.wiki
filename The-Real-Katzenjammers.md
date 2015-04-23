@@ -12,4 +12,4 @@
 [Initial Q&A ](https://github.com/CSC366/Spring2015-Section-03/wiki/The-Real-Katzenjammers-Initial-Q&A)
 
 # Lab2
-[ER Diagram ](https://github.com/CSC366/Spring2015-Section-03/wiki/The-Real-Katzenjammers:-E-R-Diagram)
+[ER Diagram ](https://github.com/CSC366/Spring2015-Section-03/wiki/The-Real-Katzenjammers:-Lab2-E-R-Diagram)
