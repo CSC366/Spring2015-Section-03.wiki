@@ -5,6 +5,7 @@
  * [Team](#team)
  * [Q&A](#qa)
  * [Lab 2 : Database Design](#lab2)
+ * [Changelog](https://github.com/CSC366/Spring2015-Section-03/wiki/Rogaine-Solutions-DDB-Changelog)
 
 
 <a name="team"/>
