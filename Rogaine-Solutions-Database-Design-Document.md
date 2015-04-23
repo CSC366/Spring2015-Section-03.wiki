@@ -8,12 +8,12 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
  * Daniel Williams
  
 ##Contents
+ * [Changelog]()
  * [Entity Sets](#lab2-es)
- * [Entity Tables](#lab2-et)
  * [Relationship Sets](#lab2-rs)
- * [Relationship Tables](#lab2-rt)
  * [Class Hierarchies/Aggregates](#lab2-cha)
  * [ER Diagram](#lab2-erd)
+ * [Relational Tables](#lab2-rt)
  * [SQL DDL Commands](#lab2-sql)
 
 <a name="lab2-es"/>
@@ -113,3 +113,92 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
 ##ER Diagram
 
 ![ER Diagram](http://i.imgur.com/Oj1rouP.png)
+
+<a name="lab2-rt"/>
+##Relational Tables
+
+###Providers
+ * masterID: `integer`
+ * name: `string`
+ * type: `string`
+ * *masterID is primary key*
+
+###Individuals
+ * masterID: `integer`
+ * gender: `string`
+ * dateOfBirth: `date
+ * *masterID is primary key*
+ * *masterID is a foreign key referencing table Providers*
+
+###Organizations
+ * masterID: `integer`
+ * established: `date`
+ * *masterID is primary key*
+ * *masterID is a foreign key referencing table Providers*
+
+###Specialities
+ * id: `integer`
+ * description: `string`
+ * *nameID is primary key*
+
+###ProviderSpeciality
+ * masterID: `integer`
+ * specialityID: `integer`
+ * type: `string`
+ * *(masterID, specialityID, type) is primary key*
+
+###Locations
+ * id: `integer`
+ * street: `string`
+ * unit: `string`
+ * city: `string`
+ * region: `string`
+ * postal: `string`
+ * county: `string`
+ * country: `string`
+ * *id is primary key*
+
+###LocatedAt
+ * masterID: `integer`
+ * locationID: `integer`
+ * type: `string`
+ * *(masterID, locationID) is primary key*
+ * *masterID is a foreign key referencing Providers*
+ * *locationID is a foreign key referencing Locations*
+
+###ContactInfo
+ * masterID: `integer`
+ * phoneNumber: `string`
+ * *(masterID, phoneNumber) is primary key*
+ * *masterID is a foreign key referencing table Providers*
+
+###SourceData
+ * sourceID: `integer`
+ * type: `string`
+ * name: `string`
+ * gender: `string`
+ * dateOfBirth: `date`
+ * isSoleProprietor: `string`
+ * mailingAddress: `string`
+ * practiceAddress: `string`
+ * phone: `string`
+ * speciality: `string`
+
+###AuditRecords
+ * sourceID: `integer`
+ * masterID: `integer`
+ * explanation: `string`
+ * *(sourceID, masterID) is primary key*
+ * *sourceID is foreign key referencing SourceData*
+ * *masterID is foreign key referencing Providers*
+
+###Additional Constraints
+**Providers.type** 
+ * Allowed values: "individual" or "organization"
+
+**ProviderSpeciality.type** 
+  * Allowed values: "primary" or "secondary"
+
+**LocatedAt.type** 
+ * Allowed values: "mailing" or "practice"
+
