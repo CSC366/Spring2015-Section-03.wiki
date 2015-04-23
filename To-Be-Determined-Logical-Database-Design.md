@@ -8,7 +8,7 @@
 - _DateOfBirth_ : date
 - _IsSoleProprietor_ : boolean
 - _MailingAddressID_ : int (FK -> Location.SourceID)
-- _PracticeAddressID_ : varchar (FK -> Location.SourceID)
+- _PracticeAddressID_ : int (FK -> Location.SourceID)
 - _Phone_ : varchar
 
 ### Location
