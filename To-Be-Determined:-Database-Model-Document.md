@@ -88,8 +88,6 @@ no clarifying attributes
 no clarifying attributes
 
 ## Class Hierarchies ##
-h1 h2 h3
-h1 h2 h3
 Entity sets **Individual** and **Organization** are types of **Provider**.
 
 
