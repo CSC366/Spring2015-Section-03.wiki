@@ -15,3 +15,5 @@
 ## Lab 3
 * [ER Document and Diagram - Revisions](https://docs.google.com/document/d/1saiKJvm6FTNg-sCEExnU6nQEQsuV3YWfewVqbFuT654/edit?usp=sharing)
 * [Change log](https://docs.google.com/document/d/1Jyn1l_rY3-55e6z8-OmR-tPCC4o4IGm9Y8Tqw-dm1bY/edit?usp=sharing)
+* [DB-setup](https://drive.google.com/file/d/0B89xIuemlOYSdU1naGlLVTVFak0/view?usp=sharing)
+* [DB-cleanup](https://drive.google.com/file/d/0B4pfMkYKlUqoamxGMGlTdlJaY0U/view?usp=sharing)
