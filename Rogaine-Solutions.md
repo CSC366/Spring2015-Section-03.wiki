@@ -51,6 +51,6 @@
 > While only one flat file will be provided, there will likely be inconsistencies in the records of the dataset. This could include additional information entered into a field for personal use, or attributes shifted by a number of columns, etc.
 
 <a name="lab2"/>
-##Database Design (Lab 2)
+##Database Design (Lab 2 and 3)
 
 [Click here to view the document](https://github.com/CSC366/Spring2015-Section-03/wiki/Rogaine-Solutions-Database-Design-Document)
