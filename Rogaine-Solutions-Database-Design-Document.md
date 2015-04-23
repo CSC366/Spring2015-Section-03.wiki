@@ -112,7 +112,7 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
 <a name="lab2-erd"/>
 ##ER Diagram
 
-![ER Diagram](http://i.imgur.com/Oj1rouP.png)
+![ER Diagram](http://i.imgur.com/da7RyRj.png)
 
 <a name="lab2-rt"/>
 ##Relational Tables
@@ -205,4 +205,5 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
 
 <a name="lab2-sql"/>
 ##SQL DDL Commands
-[Click here to view the SQL file]()
+[Database Setup SQL](https://drive.google.com/file/d/0B3-81KOZCUNwVTFDVlhKeXBNMmM/view?usp=sharing)
+[Database Cleanup SQL](https://drive.google.com/file/d/0B3-81KOZCUNwaGFFWW94U1R2Q3c/view?usp=sharing)
