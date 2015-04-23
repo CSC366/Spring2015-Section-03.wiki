@@ -45,14 +45,14 @@
 - _SpecialtyCode_ : int (FK -> Specialty.SpecialtyCode)
 - _SourceID_ : int (FK -> Provider.SourceID)
 - _IsPrimary_ : boolean
-- MDMID : int (FK -> Master.MDMID)
+- _MDMID_ : int (FK -> Master.MDMID)
 [PK (_SpecialtyCode_, _SourceID_, _IsPrimary_)]
 
 ### LocatedAt
 - _ProviderID_ : int (FK -> Provider.SourceID)
 - _LocationID_ : int (FK -> Location.SourceID)
 - _IsMailingAddress_ : boolean
-- MDMID : int (FK -> Master.MDMID)
+- _MDMID_ : int (FK -> Master.MDMID)
 [PK (_ProviderId_, _LocationID_, _IsMailingAddress_)]
 
 ---
