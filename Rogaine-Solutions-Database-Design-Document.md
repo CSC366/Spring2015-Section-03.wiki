@@ -8,12 +8,12 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
  * Daniel Williams
  
 ##Contents
- * [Changelog]()
+ * [Changelog](https://github.com/CSC366/Spring2015-Section-03/wiki/Rogaine-Solutions-DDB-Changelog)
  * [Entity Sets](#lab2-es)
  * [Relationship Sets](#lab2-rs)
  * [Class Hierarchies/Aggregates](#lab2-cha)
  * [ER Diagram](#lab2-erd)
- * [Relational Tables](#lab2-rt)
+ * [Logical Design - Relational Tables](#lab2-rt)
  * [SQL DDL Commands](#lab2-sql)
 
 <a name="lab2-es"/>
@@ -202,3 +202,7 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
 **LocatedAt.type** 
  * Allowed values: "mailing" or "practice"
 
+
+<a name="lab2-sql"/>
+##SQL DDL Commands
+[Click here to view the SQL file]()
