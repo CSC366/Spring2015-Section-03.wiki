@@ -14,3 +14,6 @@ Google Drive Viewable Link: [E-R Model Redesign](https://drive.google.com/open?i
  - For each source record, it can only have at most 1 primary and 1 secondary specialty, so we corrected our E-R diagram for that as many-to-one. For each mastered provider, it can have many primary and secondary specialties, so the arrows are also corrected to show many-to-many.
 
 # List of Constraints
+# Logical Database Design Document
+# DDL Commands to Build Tables
+# DDL Commands to Delete Tables
