@@ -15,4 +15,9 @@
 [ER Diagram ](https://github.com/CSC366/Spring2015-Section-03/wiki/The-Real-Katzenjammers:-Lab2-E-R-Diagram)
 
 # Lab3
-[ER Diagram ](https://drive.google.com/file/d/0B2XNQSEx7-wGX3VFOW04Y2dMZDQ/view?usp=sharing)
+1. [ER Diagram ](https://drive.google.com/file/d/0B2XNQSEx7-wGX3VFOW04Y2dMZDQ/view?usp=sharing)
+2. [Change Log](https://github.com/CSC366/Spring2015-Section-03/wiki/The-Real-Katzenjammers-Change-Log)
+3. After careful thought, our group conceded that there are no visible constraints.
+4. 
+5. [DB-setup.sql](https://drive.google.com/file/d/0Bxm54QUQLXwwSVhPb0doa2FWQjA/view?usp=sharing)
+6. [DB-cleanup.sql](https://drive.google.com/file/d/0B4LzI8-o9BzoMnRtbjVueFJfcWs/view?usp=sharing)
