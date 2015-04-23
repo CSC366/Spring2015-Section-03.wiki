@@ -1,5 +1,5 @@
 # E-R Model Redesign Document
-[E-R Model Redesign](https://drive.google.com/open?id=0B_AOT6kRpGFJZ2w5WS1ObWNFSnM&authuser=0)
+Google Drive Viewable Link: [E-R Model Redesign](https://drive.google.com/open?id=0B_AOT6kRpGFJZ2w5WS1ObWNFSnM&authuser=0)
 
 # Change Log
 1) Addresses
