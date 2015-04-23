@@ -1,4 +1,5 @@
-Lab 3
+# E-R Model Redesign Document
+[E-R Model Redesign](https://drive.google.com/open?id=0B_AOT6kRpGFJZ2w5WS1ObWNFSnM&authuser=0)
 
 # Change Log
 1) Addresses
@@ -11,3 +12,5 @@ Lab 3
 
 3) Specialty
  - For each source record, it can only have at most 1 primary and 1 secondary specialty, so we corrected our E-R diagram for that as many-to-one. For each mastered provider, it can have many primary and secondary specialties, so the arrows are also corrected to show many-to-many.
+
+# List of Constraints
