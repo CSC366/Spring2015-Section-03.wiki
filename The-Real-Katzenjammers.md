@@ -13,3 +13,6 @@
 
 # Lab2
 [ER Diagram ](https://github.com/CSC366/Spring2015-Section-03/wiki/The-Real-Katzenjammers:-Lab2-E-R-Diagram)
+
+# Lab3
+[ER Diagram ](https://drive.google.com/file/d/0B2XNQSEx7-wGX3VFOW04Y2dMZDQ/view?usp=sharing)
