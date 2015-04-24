@@ -1,5 +1,5 @@
 # E-R Model Redesign Document
-Google Drive Viewable Link: [E-R Model Redesign](https://drive.google.com/open?id=0B_AOT6kRpGFJc0F4YWdsVW8xLWc&authuser=0)
+Google Drive Viewable Link: [E-R Model Redesign](https://drive.google.com/open?id=0B_AOT6kRpGFJRHpHelhpTzdjR2s&authuser=0)
 
 # Change Log
 Google Drive Viewable Link: [Change Log](https://docs.google.com/document/d/1aaZIarpemyMHHVYASnUA3j4-MBWnYFtZQFMXnlK4Iuc/edit?usp=sharing)
