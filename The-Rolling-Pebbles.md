@@ -21,6 +21,8 @@
 [E-R Schema](https://docs.google.com/document/d/1VPR32oFl7aYygdoxw6bgFAx5KjIlMcBWj3SJQWjnOMg/pub)<br/>
 [E-R Diagram](https://drive.google.com/file/d/0B8XLtgZF2_qOeWdmM2hCNlA2VVk/view?usp=sharing)<br/>
 [Logical DB Design](https://docs.google.com/document/d/1P9rsP7VIfNxTEgvFEPIfHpsyjXrk5QcSfCBTSD0yPn4/pub)<br/>
+[Create-Tables SQL Script](https://drive.google.com/file/d/0B-zaX1epwpwJWmxYVjZGYlVWWEk/view?usp=sharing)<br/>
+[Drop-Tables SQL Script](https://drive.google.com/file/d/0B-zaX1epwpwJeWVqZ3hVUlR5b00/view?usp=sharing)<br/>
 Changelog:
 * MedicalProviders's Type and Name are no longer discriminating attributes
 * Made MasterMedicalProviders have same individual and organization hierarchy as our mapped MedicalProviders
