@@ -7,6 +7,7 @@
 
 ### Submissions
 - [Q & A](https://github.com/CSC366/Spring2015-Section-03/wiki/The-Automatons:-Q&A)
+- [ER Diagram Changelog](https://github.com/CSC366/Spring2015-Section-03/wiki/The-Automatons:-Changelog)
 - [Lab 2: ER Database model](https://docs.google.com/document/d/1Dqkxi79R_T_fN-Tp_nyNP4MvWRcU6hUxKkHzpfZ8IXs/edit?usp=sharing)
 - [Lab 3: Updated ER Database model](https://docs.google.com/document/d/17GTV0n_z7dBF5S0TVAf-Ya7emz_Ko91Ogdh5dE3ld6A/edit?usp=sharing)
 - [Lab 3: Logical Design](https://github.com/joshterrell805/automatons)
