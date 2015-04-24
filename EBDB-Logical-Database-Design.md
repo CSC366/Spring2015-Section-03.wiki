@@ -1,7 +1,7 @@
 ### Logical Database Design
 
-[SQL DDL Commands](https://docs.google.com/document/d/1R9njwdAO8NQpCtBSVx1SLYxAcMfzWOWGapwPL_OhYds/edit?usp=sharing)  
-[SQL DDL Clean Up](https://docs.google.com/document/d/1Udfc_sGmle6GCzHio55zcJi3QQ3YZNZcv5FFToO1Gvk/edit?usp=sharing)
+[SQL DDL Commands](https://docs.google.com/document/d/1I8vFSn9om8zBl7l8khs-9FoAiq9G8oNqtHNfMbh-A0M/edit?usp=sharing)  
+[SQL DDL Clean Up](https://docs.google.com/document/d/1YYYsNMhjutyWT7al4ROFwHOSzyOsOSDvVCGQmb6sT6M/edit?usp=sharing)
 
 * Source Providers
   * Attributes
