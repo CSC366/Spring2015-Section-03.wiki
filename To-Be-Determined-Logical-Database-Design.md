@@ -57,8 +57,8 @@
 
 ---
 # Database SQL DDL
-<!-- DB-setup.sql here -->
-<!-- DB-cleanup.sql here -->
+[DB-setup.sql](https://drive.google.com/file/d/0B8CnSyKehbWGVGZCenhrSDVDNlk/view?usp=sharing)
+[DB-cleanup.sql](https://drive.google.com/file/d/0B8CnSyKehbWGS2Z2TzBOOG9WdzA/view?usp=sharing)
 
 ---
 ![TBD Beer. ](http://i.imgur.com/5PnTREt.png)
