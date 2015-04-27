@@ -5,4 +5,3 @@
 - Changed 'specialized in' relationship from provider to specialty from many-to-0..2 to many-to-many
 
 ---
-![TBD Beer. ](http://i.imgur.com/5PnTREt.png)
