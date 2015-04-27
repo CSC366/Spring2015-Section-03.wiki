@@ -5,6 +5,12 @@
 
 **Instructions:** _create a team page. Put Q&A session questions on the team page (as a separate sub page)_
 
+** Data !**
+
+ * [List of Providers: Providers.tsv (~9Meg)](http://www.csc.calpoly.edu/366-Spring2015/project/03/data/Providers.tsv)
+ * [List of Specializations: Specialties.tsv (~89Kb)](http://www.csc.calpoly.edu/366-Spring2015/project/03/data/Specialties.tsv)
+
+
 **Teams**
 
 * [The Rolling Pebbles](https://github.com/CSC366/Spring2015-Section-03/wiki/The-Rolling-Pebbles)
