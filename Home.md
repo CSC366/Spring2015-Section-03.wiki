@@ -7,8 +7,8 @@
 
 ** Data !**
 
- * [List of Providers: Providers.tsv (~9Meg)](http://www.csc.calpoly.edu/366-Spring2015/project/03/data/Providers.tsv)
- * [List of Specializations: Specialties.tsv (~89Kb)](http://www.csc.calpoly.edu/366-Spring2015/project/03/data/Specialties.tsv)
+ * [List of Providers: Providers.tsv (~9Meg)](http://users.csc.calpoly.edu/~dekhtyar/366-Spring2015/project/03/data/Providers.tsv)
+ * [List of Specializations: Specialties.tsv (~89Kb)](http://www.csc.calpoly.edu/~dekhtyar/366-Spring2015/project/03/data/Specialties.tsv)
 
 
 **Teams**
