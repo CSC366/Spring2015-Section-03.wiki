@@ -5,103 +5,103 @@
 
 * Source Providers
   * Attributes
-    * SourceId
-    * Name
-    * Type
-    * Phone Number
-    * Date of Birth
-    * Is Sole Proprietor
-    * Gender
-    * Established
-    * Primary Specialty
-    * Secondary Specialty
+    * SourceId - INT
+    * Name - VARCHAR
+    * Type - CHAR
+    * Phone Number - VARCHAR
+    * Date of Birth - DATE
+    * Is Sole Proprietor - BOOLEAN
+    * Gender - CHAR
+    * Established - STRING
+    * Primary Specialty - INT
+    * Secondary Specialty - INT
   * Attributes Primary Specialty and Secondary Specialty are foreign keys referencing table Specialties
   * Primary Key is SourceId
 
 * Addresses
   * Attributes
-    * SourceId
-    * Type
-    * Street
-    * City
-    * Country
-    * County
-    * Post Code
-    * Unit
-    * Region 
+    * SourceId - INT
+    * Type - CHAR
+    * Street - VARCHAR
+    * City - VARCHAR
+    * Country - VARCHAR
+    * County - VARCHAR
+    * Post Code - VARCHAR
+    * Unit - VARCHAR
+    * Region - VARCHAR
   * Attribute SourceId is a foreign key referencing table Source Providers.
   * Primary key is SourceId and Type.
 
 * Specialties
   * Attributes
-    * Code
-    * Description
+    * ID - INT
+    * Parent ID - INT
+    * Code - VARCHAR
+    * Description - VARCHAR
   * Primary key is Code
 
 * Mastered Providers
   * Attributes
-    * MasterId
-    * Name
-    * Type
-    * Date of Birth
-    * Is Sole Proprietor
-    * Gender
-    * Established
+    * MasterId - INT
+    * Name - VARCHAR
+    * Type - CHAR
+    * Date of Birth - DATE
+    * Is Sole Proprietor - BOOLEAN
+    * Gender - CHAR
+    * Established - DATE
   * Primary Key is MasterId
 
 * Audit
   * Attributes
-    * Audit Number
-    * Date
-    * Comment
-    * Code Line
-    * Active
+    * Audit Number - INT
+    * Date - DATETIME
+    * Comment - VARCHAR
+    * Code Line - INT
+    * Active - BOOLEAN
   * Primary key is Audit Number
 
 * Phone Numbers
   * Attributes
-    * MasterId
-    * Phone Number
+    * MasterId - INT
+    * Phone Number - VARCHAR
   * Attribute Master Id is a foreign key referencing table Mastered Providers
   * Primary Key is MasterId and Phone Number
 
 * MasteredSpecialty1
   * Attributes
-    * MasterId
-    * Specialty Code
+    * MasterId - INT
+    * Specialty ID - INT 
   * Attribute MasterId is a foreign key referencing table Mastered Providers
-  * Primary Key is MasterId and Specialty Code
+  * Primary Key is MasterId and Specialty ID
 
 * MasteredSpecialty2
   * Attributes
-    * MasterId
-    * Specialty Code
+    * MasterId - INT
+    * Specialty ID - INT
   * Attribute MasterId is a foreign key referencing table Mastered Providers
-  * Primary Key is MasterId and Specialty Code
+  * Primary Key is MasterId and Specialty ID
 
 * MasteredWorksAt 
   * Attributes
-    * MasterId
-    * SourceId
-    * Type
+    * MasterId - INT
+    * SourceId - INT
   * Attribute MasterId is a foreign key referencing table Mastered Providers.
   * Attribute SourceId is a foreign key referencing table Source Providers.
-  * Primary Key is MasterId, SourceId, and Type
+  * Primary Key is MasterId and SourceId
 
 * ReceivesMasteredMailAt
   * Attributes
-     * MasterId
-     * SourceId
-     * Type
+     * MasterId - INT
+     * SourceId - INT
   * Attribute MasterId is a foreign Key referencing table Mastered Providers.
   * Attribute SourceId is a foreign Key referencing table Source Providers.
- * Primary key is MasterId, SourceId, and Type.
+ * Primary key is MasterId and SourceId
 
 * Changes
   * Attributes
-    * Audit Number
-    * MasterId
-    * SourceId
+    * Audit Number - INT
+    * MasterId - INT
+    * SourceId - INT
   * Attribute Audit Number is a foreign key referencing table Audits.
   * Attribute MasterId is a foreign key referencing table Mastered Providers.
   * Attribute SourceId is a foreign key referencing table Source Providers.
