@@ -5,7 +5,8 @@
 * Type is Individual or Organization.
 * Sole Proprietor is Yes, No, X or Null.
 * Country name is a full name, not an ISO code.
-* Post Code must have five or nine digits
+* Post Code must have five or nine digits.
+* Address Type must either be W or M (WorksAt or Mailing).
 
 ### Relationship Constraints
 * All relationships must have referential integrity. 
