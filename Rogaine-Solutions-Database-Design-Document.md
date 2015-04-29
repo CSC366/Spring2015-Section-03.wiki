@@ -93,6 +93,11 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
  * **Multiplicity** : Many-To-Many
  * **Attributes** : Type
 
+##SpecialtyParent
+
+ * **Participating Sets** : Specialty, Specialty
+ * **Multiplicity** : Many-To-Many
+
 ###Involves
 
  * **Participating Sets** : AuditRecords, Provider
@@ -136,16 +141,42 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
  * *masterID is primary key*
  * *masterID is a foreign key referencing table Providers*
 
+###CleanProviders
+ * sourceID: `integer`
+ * name: `string`
+ * type: `string`
+ * *sourceID is primary key*
+
+###CleanIndividuals
+ * sourceID: `integer`
+ * gender: `string`
+ * dateOfBirth: `date
+ * *sourceID is primary key*
+ * *sourceID is a foreign key referencing table CleanProviders*
+
+###CleanOrganizations
+ * sourceID: `integer`
+ * established: `date`
+ * *sourceID is primary key*
+ * *sourceID is a foreign key referencing table CleanProviders*
+
 ###Specialities
  * id: `integer`
  * description: `string`
  * *nameID is primary key*
 
-###ProviderSpeciality
+###ProviderSpecialty
  * masterID: `integer`
  * specialityID: `integer`
  * type: `string`
  * *(masterID, specialityID, type) is primary key*
+
+###SpecialtyParent
+ * Parent: `string`
+ * Child: `string`
+ * *(Parent, Child) is primary key*
+ * *Parent is foreign key referencing Specialty*
+ * *Child is foreign key referencing Specialty*
 
 ###Locations
  * id: `integer`
@@ -179,10 +210,23 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
  * gender: `string`
  * dateOfBirth: `date`
  * isSoleProprietor: `string`
- * mailingAddress: `string`
- * practiceAddress: `string`
+ * mailingStreet: `string`
+ * mailingUnit: `string`
+ * mailingCity: `string`
+ * mailingRegion: `string`
+ * mailingPostCode: `string`
+ * mailingCounty: `string`
+ * mailingCountry: `string`
+ * practiceStreet: `string`
+ * practiceUnit: `string`
+ * practiceCity: `string`
+ * practiceRegion: `string`
+ * practicePostCode: `string`
+ * practiceCounty: `string`
+ * practiceCountry: `string`
  * phone: `string`
- * speciality: `string`
+ * primarySpecialty: `string`
+ * secondarySpecialty: `string`
 
 ###AuditRecords
  * sourceID: `integer`
