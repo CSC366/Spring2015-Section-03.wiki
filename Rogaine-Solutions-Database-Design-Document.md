@@ -111,8 +111,12 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
 ##Class Hierarchies/Aggregates
 
  * Provider
-   * Individuals *is a provider*
-   * Organizations *is a provider*
+   * Individuals *is a CleanProvider*
+   * Organizations *is a CleanProvider*
+
+ * CleanProvider
+   * CleanIndividuals *is a CleanProvider*
+   * CleanOrganizations *is a CleanProvider*
 
 <a name="lab2-erd"/>
 ##ER Diagram
@@ -162,6 +166,7 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
 
 ###Specialities
  * id: `integer`
+ * code: `string`
  * description: `string`
  * *nameID is primary key*
 
