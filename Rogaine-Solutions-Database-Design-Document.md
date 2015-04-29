@@ -112,7 +112,7 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
 <a name="lab2-erd"/>
 ##ER Diagram
 
-![ER Diagram](http://i.imgur.com/da7RyRj.png)
+![ER Diagram](http://i.imgur.com/tIPKU8N.png)
 
 <a name="lab2-rt"/>
 ##Relational Tables
