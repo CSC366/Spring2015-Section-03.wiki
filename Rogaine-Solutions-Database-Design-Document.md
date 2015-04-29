@@ -164,6 +164,14 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
  * *sourceID is primary key*
  * *sourceID is a foreign key referencing table CleanProviders*
 
+###CleanProviderSpecialty
+ * sourceID: `integer`
+ * specialtyID: `integer` 
+ * type: `string`
+ * *(sourceID, type) is primary key*
+ * *specialityID is foreign key referencing Speciality*
+ * *sourceID is foreign key referencing CleanProviders*
+
 ###Specialities
  * id: `integer`
  * code: `string`
@@ -247,6 +255,9 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
 
 **ProviderSpeciality.type** 
   * Allowed values: "primary" or "secondary"
+
+**CleanProviderSpeciality.type**
+ * Allowed values: "primary" or "secondary"
 
 **LocatedAt.type** 
  * Allowed values: "mailing" or "practice"
