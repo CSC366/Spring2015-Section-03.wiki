@@ -240,11 +240,24 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
  * *sourceID is foreign key referencing CleanProviders*
  * *locationID is foreign key referencing Locations*
 
-###ContactInfo
- * masterID: `integer`
+###PhoneNumbers
+ * sourceID: `integer`
  * phoneNumber: `string`
+ * *sourceID is primary key*
+ * *sourceID is foreign key referencing CleanProviders*
+
+###CleanedProviderPhone
+ * masterID: `integer`
+ * sourceID: `integer`
+ * *sourceID is foreign key referencing PhoneNumbers*
+ * *masterID is foreign key referencing Providers*
+ * *(masterID, sourceID) is primary key*
+
+###ProviderPhone
+ * masterID: `id`
+ * phoneNumber: `string` 
  * *(masterID, phoneNumber) is primary key*
- * *masterID is a foreign key referencing table Providers*
+ * *masterID is foreign key referencing CleanProvider*
 
 ###SourceData
  * sourceID: `integer`
