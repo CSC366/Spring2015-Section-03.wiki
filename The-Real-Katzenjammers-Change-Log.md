@@ -17,3 +17,21 @@ ER Diagram Wiki page modified. Now correctly reflects changes made to ER Diagram
 DB-setup Modified. Individual Table removed. Organization Table Removed. Collapsed into Source(provider) table to hold the same information
 
 DB-setup Modified. Specialty Table Modified. Added PARENT_ID changed description attribute to DEFINITION. Now has Foreign Key to itself pointing PARENT_ID to ID.
+
+##April 29
+
+ER Diagram Modified. Primary and secondary relationship sets corrected. Now correctly shows many-to-one relationship between providers and specialties.
+
+ER Diagram Modified. flag attribute added to Mastered Specialties Relationship. It distinguishes between a primary and secondary relationship.
+
+ER Diagram Modified. Mastered Provider relationship removed. It was redundant with Crosswalk relationship.
+
+ER Diagram Modified. Answers relationship set corrected. Now correctly shows a one to one relationship between "Provider" and "Phone."
+
+ER Diagram Modified. Address relationship set now weak. Its Identifying Owner is "Provider". Its identifying Relationship is "Addressed At."
+
+Logical Database Design Document Changed. Now reflects changes to the ER Diagram.
+
+DB-setup Changed. Now reflects the re-written Logical Database Design Document.
+
+DB-cleanup Changed. Now reflects the re-written Logical Database Design Document.
