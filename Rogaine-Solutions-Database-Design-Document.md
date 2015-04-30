@@ -150,6 +150,7 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
  * name: `string`
  * type: `string`
  * *sourceID is primary key*
+ * *sourceID is foreign key referencing SourceData*
 
 ###CleanIndividuals
  * sourceID: `integer`
@@ -200,6 +201,7 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
  * postal: `string`
  * county: `string`
  * country: `string`
+ * type: `integer`
  * *id is primary key*
 
 ###LocatedAt
@@ -209,6 +211,14 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
  * *(masterID, locationID) is primary key*
  * *masterID is a foreign key referencing Providers*
  * *locationID is a foreign key referencing Locations*
+
+###CleanLocatedAt
+ * sourceID: `integer`
+ * locationID: `integer`
+ * type: `string`
+ * *(sourceID, locationID, type) is primary key*
+ * *sourceID is foreign key referencing CleanProviders*
+ * *locationID is foreign key referencing Locations*
 
 ###ContactInfo
  * masterID: `integer`
@@ -240,12 +250,13 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
  * phone: `string`
  * primarySpecialty: `string`
  * secondarySpecialty: `string`
+ * *sourceID is primary key*
 
 ###AuditRecords
  * sourceID: `integer`
  * masterID: `integer`
  * explanation: `string`
- * *(sourceID, masterID) is primary key*
+ * *sourceID is primary key*
  * *sourceID is foreign key referencing SourceData*
  * *masterID is foreign key referencing Providers*
 
