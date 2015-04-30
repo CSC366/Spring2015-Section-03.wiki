@@ -309,6 +309,6 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
 
 <a name="lab2-sql"/>
 ##SQL DDL Commands
-[Database Setup SQL](https://drive.google.com/file/d/0B3-81KOZCUNwVTFDVlhKeXBNMmM/view?usp=sharing)
+[Database Setup SQL](https://drive.google.com/file/d/0B2L79COf84tMUi1JelBBUVh3OVk/view?usp=sharing)
 
-[Database Cleanup SQL](https://drive.google.com/file/d/0B3-81KOZCUNwaGFFWW94U1R2Q3c/view?usp=sharing)
+[Database Cleanup SQL](https://drive.google.com/file/d/0B2L79COf84tMTEpHQW9VMzNLbWM/view?usp=sharing)
