@@ -12,7 +12,7 @@
 - _Phone_ : varchar
 
 ### Location
-- _SourceID_ : int (PK)
+- _LocationID_ : int (PK)
 - _Street_ : varchar
 - _Unit_ : varchar
 - _City_ : varchar
@@ -20,6 +20,9 @@
 - _PostCode_ : varchar
 - _County_ : varchar
 - _Country_ : varchar
+- _ProviderID_ : int (FK -> Provider.SourceID)
+- _IsMailingAddress_ : boolean
+- _MDMID_ : int (FK -> Master.MDMID)
 
 ### Specialty
 - _SpecialtyCode_ : int (PK)
@@ -48,12 +51,6 @@
 - _MDMID_ : int (FK -> Master.MDMID)
 [PK (_SpecialtyCode_, _SourceID_, _IsPrimary_)]
 
-### LocatedAt
-- _ProviderID_ : int (FK -> Provider.SourceID)
-- _LocationID_ : int (FK -> Location.SourceID)
-- _IsMailingAddress_ : boolean
-- _MDMID_ : int (FK -> Master.MDMID)
-[PK (_ProviderId_, _LocationID_, _IsMailingAddress_)]
 
 ---
 # Database SQL DDL
