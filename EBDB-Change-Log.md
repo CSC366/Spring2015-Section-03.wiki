@@ -1,4 +1,4 @@
-Lab 3:  
+Lab 3:
 * Changed MasteredSpecializes1 to many-to-many.
 * Changed MasteredSpecializes2 to many-to-many.
 * Changed MasteredWorksAt to many-to-many.
@@ -10,7 +10,7 @@ Lab 3:
 
 No Lab 4  
 
-Lab 5:  
+Lab 5:
 * Removed attribute “Phone number” from Source Provider
 * Added HasPhone relationship between Source provider and Phone numbers
 * Added attributed “type” to Addresses entity.
