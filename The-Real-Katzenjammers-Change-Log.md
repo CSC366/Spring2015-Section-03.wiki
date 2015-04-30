@@ -30,6 +30,8 @@ ER Diagram Modified. Answers relationship set corrected. Now correctly shows a o
 
 ER Diagram Modified. Address relationship set now weak. Its Identifying Owner is "Provider". Its identifying Relationship is "Addressed At."
 
+ER Diagram Modified. Removed Source entity set and Equivalent relationship set. Audit now relates to aggregation over "Provider" and "Master". 
+
 Logical Database Design Document Changed. Now reflects changes to the ER Diagram.
 
 DB-setup Changed. Now reflects the re-written Logical Database Design Document.
