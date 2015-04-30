@@ -9,19 +9,6 @@ Ian Kingsbury
 
 ## Entity Sets ##
 
-**Source:**
-+Source ID+:number, 
-Type:string, 
-Name:string, 
-Gender:string, 
-Date of Birth:date, 
-Is Sole Proprietor:{true, false}, 
-Mailing Address:string, 
-Practice Address:string, 
-Phone:string, 
-Specialty:string
-
-
 **Provider:**
 +Source ID+:number, 
 Type:string, 
@@ -93,4 +80,4 @@ Entity sets **Individual** and **Organization** are types of **Provider**.
 
 ## Design E-R Diagram ##
 ---
-![TBD Beer. ](http://i.imgur.com/TYAtRBi.png)
+![TBD Beer. ](http://i.imgur.com/Ogfsjpx.png)
