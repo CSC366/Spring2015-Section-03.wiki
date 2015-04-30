@@ -7,4 +7,5 @@
 ---
 ### Design ERD Rev2 -> Rev3
 - Removed Source Entity from text in Database Model Document.
-- Updated E-R Diagram in Database Model Document. 
+- Updated E-R Diagram in Database Model Document.
+- Made Provider to Location relationship weak
