@@ -11,4 +11,4 @@
 - [Lab 2: ER Database model](https://docs.google.com/document/d/1Dqkxi79R_T_fN-Tp_nyNP4MvWRcU6hUxKkHzpfZ8IXs/edit?usp=sharing)
 - [Lab 3: Updated ER Database model](https://docs.google.com/document/d/17GTV0n_z7dBF5S0TVAf-Ya7emz_Ko91Ogdh5dE3ld6A/edit?usp=sharing)
 - [Lab 3: Logical Design](https://github.com/joshterrell805/automatons) *We added your github account "dekhtyar" to this repo*
-- [Lab 5: Combination of all Documents](https://drive.google.com/file/d/0B7_2k97m180jTk03TkdocnVYcDA/view?usp=sharing)
+- [Lab 5: Combination of all Documents "lab5-automatons.pdf"](https://drive.google.com/file/d/0B7_2k97m180jTk03TkdocnVYcDA/view?usp=sharing)
