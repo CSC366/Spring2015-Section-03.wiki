@@ -41,13 +41,13 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
 
  * **ID** `String`
  * Title `String`
- * ParentId 'int'
- * Code 'String'
- * Definition 'String'
+ * ParentId `int`
+ * Code `String`
+ * Definition `String`
 
 ###Locations
 
- * **ID** 'int'
+ * **ID** `int`
  * Street `String`
  * Unit `String`
  * City `String`
@@ -74,25 +74,24 @@ This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki
  * Gender `char(1)`
  * DOB `DateTime`
  * Is Sole Proprietor `boolean`
- * Mailing Street 'String'
- * Mailing Unit 'String'
- * Mailing City 'String'
- * Mailing Region 'String'
- * Mailing Postal Code 'String'
- * Mailing County 'String'
- * Mailing Country 'String'
- * Mailing Phone 'String'
- * Practice Street 'String'
- * Practice Unit 'String'
- * Practice City 'String'
- * Practice Region 'String'
- * Practice Postal Code 'String'
- * Practice County 'String'
- * Practice Country 'String'
- * Practice Phone 'String'
- * Primary Specialty 'String'
- * Secondary Specialty 'String'
-
+ * Mailing Street `String`
+ * Mailing Unit `String`
+ * Mailing City `String`
+ * Mailing Region `String`
+ * Mailing Postal Code `String`
+ * Mailing County `String`
+ * Mailing Country `String`
+ * Mailing Phone `String`
+ * Practice Street `String`
+ * Practice Unit `String`
+ * Practice City `String`
+ * Practice Region `String`
+ * Practice Postal Code `String`
+ * Practice County `String`
+ * Practice Country `String`
+ * Practice Phone `String`
+ * Primary Specialty `String`
+ * Secondary Specialty `String`
 
 <a name="lab2-rs"/>
 ##Relationship Sets
