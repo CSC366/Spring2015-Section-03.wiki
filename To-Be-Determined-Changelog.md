@@ -5,3 +5,6 @@
 - Changed 'specialized in' relationship from provider to specialty from many-to-0..2 to many-to-many
 
 ---
+### Design ERD Rev2 -> Rev3
+- Removed Source Entity from text in Database Model Document.
+- Updated E-R Diagram in Database Model Document. 
