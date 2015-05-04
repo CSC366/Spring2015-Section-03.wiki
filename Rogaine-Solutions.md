@@ -5,6 +5,7 @@
  * [Team](#team)
  * [Q&A](#qa)
  * [Lab 2/3 : Database Design](#lab2)
+ * [Lab 5: Database Design PDF)(https://drive.google.com/file/d/0BxJTN3MYFXFULWFuXzBYa1JtUVk/view?usp=sharing)
  * [Changelog](https://github.com/CSC366/Spring2015-Section-03/wiki/Rogaine-Solutions-DDB-Changelog)
 
 
