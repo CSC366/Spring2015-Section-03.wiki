@@ -1,4 +1,4 @@
-This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki/Rogaine-Solutions)'s document for Lab 2 and 3 : Database requirements and design with revisions
+This is [Rogaine Solutions](https://github.com/CSC366/Spring2015-Section-03/wiki/Rogaine-Solutions)'s document for Lab 2, 3, and 5 : Database requirements and design with revisions
 
 **Team Members**
  * Mandy Chan
