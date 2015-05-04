@@ -5,7 +5,7 @@
  * [Team](#team)
  * [Q&A](#qa)
  * [Lab 2/3 : Database Design](#lab2)
- * [Lab 5: Database Design PDF)(https://drive.google.com/file/d/0BxJTN3MYFXFULWFuXzBYa1JtUVk/view?usp=sharing)
+ * [Lab 5: Database Design PDF](https://drive.google.com/file/d/0BxJTN3MYFXFULWFuXzBYa1JtUVk/view?usp=sharing)
  * [Changelog](https://github.com/CSC366/Spring2015-Section-03/wiki/Rogaine-Solutions-DDB-Changelog)
 
 
@@ -55,3 +55,5 @@
 ##Database Design (Lab 2 and 3)
 
 [Click here to view the document](https://github.com/CSC366/Spring2015-Section-03/wiki/Rogaine-Solutions-Database-Design-Document)
+
+[Click here to view the final design document (PDF)](https://drive.google.com/file/d/0BxJTN3MYFXFULWFuXzBYa1JtUVk/view?usp=sharing)
