@@ -5,6 +5,9 @@
 * Kevin Tom
 * Joey Wilson
 
+### Final Database Design
+[Final Design](https://docs.google.com/document/d/1zFV564ytwhMBDPVFKAjvedzGtY6xqyk21sUOqqKQZ7Q/edit?usp=sharing)
+
 ### E-R Diagram
 [Diagram and Info](https://github.com/CSC366/Spring2015-Section-03/wiki/EBDB-Entity-Relation-Diagram)
 
