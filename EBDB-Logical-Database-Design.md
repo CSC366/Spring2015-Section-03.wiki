@@ -38,6 +38,7 @@
     * Parent ID - INT
     * Code - VARCHAR
     * Description - VARCHAR
+    * URL - VARCHAR
   * Primary key is Code
 
 * PhoneNumber
@@ -45,6 +46,7 @@
     * SourceId - INT
     * Phone Number - VARCHAR
   * Primary key is SourceId
+  * Attribute SourceId is Foreign Key referencing table SourceProviders 
 
 * Mastered Providers
   * Attributes
@@ -66,7 +68,7 @@
     * Active - BOOLEAN
   * Primary key is Audit Number
 
-* MasteredHasPhone
+* MasteredHasPhoneNumber
   * Attributes
     * MasterId - INT
     * SourceId - INT
@@ -79,6 +81,7 @@
     * MasterId - INT
     * Specialty ID - INT 
   * Attribute MasterId is a foreign key referencing table Mastered Providers
+  * Attribute SpecialtyId is a foreign key referencing table Specialties
   * Primary Key is MasterId and Specialty ID
 
 * MasteredSpecialty2
@@ -86,6 +89,7 @@
     * MasterId - INT
     * Specialty ID - INT
   * Attribute MasterId is a foreign key referencing table Mastered Providers
+  * Attribute SpecialtyId is a foreign key referencing table Specialties
   * Primary Key is MasterId and Specialty ID
 
 * MasteredWorksAt 
