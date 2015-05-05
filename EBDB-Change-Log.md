@@ -15,4 +15,7 @@ Lab 5:
 * Added HasPhone relationship between Source provider and Phone numbers
 * Added attributed “type” to Addresses entity.
 * Changed WorksAt and ReceivesMailAt to one-to-one relationships
+* Deleted ReceivesMailAt and changed WorksAt to HasAddress
+* Changed HasAddress to many to one with the constraint on Source Providers
+
 * Fixed E-R Description to match diagram
