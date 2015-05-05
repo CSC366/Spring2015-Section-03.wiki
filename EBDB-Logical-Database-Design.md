@@ -11,11 +11,11 @@
     * Date of Birth - DATE
     * Is Sole Proprietor - BOOLEAN
     * Gender - CHAR
-    * Established - STRING
+    * Established - VARCHAR
     * Primary Specialty - INT
     * Secondary Specialty - INT
+    * Phone Number - VARCHAR
   * Attributes Primary Specialty and Secondary Specialty are foreign keys referencing table Specialties
-  * PhoneId is a foreign key to PhoneNumbers 
   * Primary Key is SourceId
 
 * Addresses
