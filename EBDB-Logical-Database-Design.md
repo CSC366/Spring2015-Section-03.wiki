@@ -60,7 +60,7 @@
     * Active - BOOLEAN
   * Primary key is Audit Number
 
-* Phone Numbers
+* HasPhone
   * Attributes
     * MasterId - INT
     * Phone Number - VARCHAR
