@@ -8,7 +8,6 @@
     * SourceId - INT
     * Name - VARCHAR
     * Type - CHAR
-    * Phone Number - VARCHAR
     * Date of Birth - DATE
     * Is Sole Proprietor - BOOLEAN
     * Gender - CHAR
@@ -16,6 +15,7 @@
     * Primary Specialty - INT
     * Secondary Specialty - INT
   * Attributes Primary Specialty and Secondary Specialty are foreign keys referencing table Specialties
+  * PhoneId is a foreign key to PhoneNumbers 
   * Primary Key is SourceId
 
 * Addresses
@@ -40,6 +40,12 @@
     * Description - VARCHAR
   * Primary key is Code
 
+* PhoneNumber
+  * Attributes
+    * SourceId - INT
+    * Phone Number - VARCHAR
+  * Primary key is SourceId
+
 * Mastered Providers
   * Attributes
     * MasterId - INT
@@ -60,12 +66,13 @@
     * Active - BOOLEAN
   * Primary key is Audit Number
 
-* HasPhone
+* MasteredHasPhone
   * Attributes
     * MasterId - INT
-    * Phone Number - VARCHAR
+    * SourceId - INT
   * Attribute Master Id is a foreign key referencing table Mastered Providers
-  * Primary Key is MasterId and Phone Number
+  * Attribute SourceId is a foreign key referencing table PhoneNumbers
+  * Primary Key is MasterId and SourceId
 
 * MasteredSpecialty1
   * Attributes
