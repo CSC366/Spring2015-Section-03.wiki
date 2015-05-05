@@ -34,8 +34,8 @@ Changelog:
 * Add participation constraint on MedicalProviders for its relationship with RawData; also add for MasterMedicalProviders for its relationship with MedicalProviders while removing for MedicalProviders
 
 ###Lab 5###
-[Document](https://drive.google.com/file/d/0B8XLtgZF2_qOX1ZHRzYwNW81ajg/view?usp=sharing)
-[DB Setup Script](https://drive.google.com/file/d/0B-zaX1epwpwJM2pWay14S2FSLXc/view?usp=sharing)
+[Document](https://drive.google.com/file/d/0B8XLtgZF2_qOX1ZHRzYwNW81ajg/view?usp=sharing)<br/>
+[DB Setup Script](https://drive.google.com/file/d/0B-zaX1epwpwJM2pWay14S2FSLXc/view?usp=sharing)<br/>
 
 ##QA Session##
 ##Categories##
