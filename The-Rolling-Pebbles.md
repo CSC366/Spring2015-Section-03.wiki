@@ -12,6 +12,7 @@
 ##Labs##
 [Lab 2](#lab-2)<br/>
 [Lab 3](#lab-3)<br/>
+[Lab 5](#lab-5)<br/>
 
 ###Lab 2###
 [E-R Schema](https://docs.google.com/document/d/1ajHTmN3TMP8QFxj-D3qVeky8_DZZQo8y1aaq-wSMXSo/pub)<br/>
@@ -32,6 +33,9 @@ Changelog:
 * Consistent labeling of date of birth
 * Add participation constraint on MedicalProviders for its relationship with RawData; also add for MasterMedicalProviders for its relationship with MedicalProviders while removing for MedicalProviders
 
+###Lab 5###
+[Document](https://drive.google.com/file/d/0B8XLtgZF2_qOX1ZHRzYwNW81ajg/view?usp=sharing)
+[DB Setup Script](https://drive.google.com/file/d/0B-zaX1epwpwJM2pWay14S2FSLXc/view?usp=sharing)
 
 ##QA Session##
 ##Categories##
