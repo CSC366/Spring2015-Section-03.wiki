@@ -37,3 +37,9 @@ Logical Database Design Document Changed. Now reflects changes to the ER Diagram
 DB-setup Changed. Now reflects the re-written Logical Database Design Document.
 
 DB-cleanup Changed. Now reflects the re-written Logical Database Design Document.
+
+##May 4
+
+ER Diagram Modified. Relationship between Provider and Phone removed.
+
+ER Diagram Modified. Phone Is now a weak entity set owned by Master.
