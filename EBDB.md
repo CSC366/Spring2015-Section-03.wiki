@@ -6,7 +6,7 @@
 * Joey Wilson
 
 ###Lab 5 Deliverables
-* [lab5-EBDB pdf](https://drive.google.com/file/d/0BxSsXWxuN0UkZ0cyNGR6dmNPT1E/view?usp=sharing)
+* [lab5-EBDB pdf](https://drive.google.com/file/d/0BxSsXWxuN0UkTlZLMVBpUndOeG8/view?usp=sharing)
 * [DB-setup] (https://drive.google.com/file/d/0BxSsXWxuN0UkZDRteldmdGNWT1U/view?usp=sharing)
 * [DB-cleanup] (https://drive.google.com/file/d/0BxSsXWxuN0UkWEdrbWZONlMwMjQ/view?usp=sharing)
 
