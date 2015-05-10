@@ -6,7 +6,8 @@
 * Joey Wilson
 
 ###Lab 5 Deliverables
-[Lab 5]()
+* [lab5-EBDB pdf]()
+* [DB-setup] ()
 
 ### Final Database Design
 [Final Design](https://docs.google.com/document/d/1zFV564ytwhMBDPVFKAjvedzGtY6xqyk21sUOqqKQZ7Q/edit?usp=sharing)
