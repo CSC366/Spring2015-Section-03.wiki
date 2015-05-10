@@ -22,8 +22,7 @@
 5. [DB-setup.sql](https://drive.google.com/file/d/0Bxm54QUQLXwwSVhPb0doa2FWQjA/view?usp=sharing)
 6. [DB-cleanup.sql](https://drive.google.com/file/d/0B4LzI8-o9BzoMnRtbjVueFJfcWs/view?usp=sharing)
 
-# Lab4
-1. [Change Log](https://github.com/CSC366/Spring2015-Section-03/wiki/The-Real-Katzenjammers-Change-Log) 
-2. [lab5-RealKatzenjammers]()
-3. [DB-setup.sql](https://drive.google.com/file/d/0Bxm54QUQLXwwSVhPb0doa2FWQjA/view?usp=sharing)
-4. [DB-cleanup.sql](https://drive.google.com/file/d/0B4LzI8-o9BzoMnRtbjVueFJfcWs/view?usp=sharing) 
+# Lab4 
+1. [lab5-RealKatzenjammers](https://drive.google.com/file/d/0B2XNQSEx7-wGM2hLYk1mcVlSV1E/view?usp=sharing)
+2. [DB-setup.sql](https://drive.google.com/file/d/0Bxm54QUQLXwwSVhPb0doa2FWQjA/view?usp=sharing)
+3. [DB-cleanup.sql](https://drive.google.com/file/d/0B4LzI8-o9BzoMnRtbjVueFJfcWs/view?usp=sharing) 
