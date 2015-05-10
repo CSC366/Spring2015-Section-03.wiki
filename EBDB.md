@@ -7,7 +7,8 @@
 
 ###Lab 5 Deliverables
 * [lab5-EBDB pdf](https://drive.google.com/file/d/0BxSsXWxuN0UkY3ZILU5oMFB2TEU/view?usp=sharing)
-* [DB-setup] ()
+* [DB-setup] (https://drive.google.com/file/d/0BxSsXWxuN0UkS0ZFY2ZXOFlqUlE/view?usp=sharing)
+* [DB-cleanup] (https://drive.google.com/file/d/0BxSsXWxuN0UkMmthUzg4bW9RaG8/view?usp=sharing)
 
 ### Final Database Design
 [Final Design](https://docs.google.com/document/d/1zFV564ytwhMBDPVFKAjvedzGtY6xqyk21sUOqqKQZ7Q/edit?usp=sharing)
