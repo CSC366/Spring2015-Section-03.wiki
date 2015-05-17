@@ -13,6 +13,7 @@
 [Lab 2](#lab-2)<br/>
 [Lab 3](#lab-3)<br/>
 [Lab 5](#lab-5)<br/>
+[Lab 6](#lab-6)<br/>
 
 ###Lab 2###
 [E-R Schema](https://docs.google.com/document/d/1ajHTmN3TMP8QFxj-D3qVeky8_DZZQo8y1aaq-wSMXSo/pub)<br/>
@@ -37,6 +38,9 @@ Changelog:
 [Document](https://drive.google.com/file/d/0B8XLtgZF2_qOX1ZHRzYwNW81ajg/view?usp=sharing)<br/>
 [DB Setup Script](https://drive.google.com/file/d/0B-zaX1epwpwJM2pWay14S2FSLXc/view?usp=sharing)<br/>
 Raw data successfully loaded.<br/>
+
+###Lab 6###
+[Business Rules](https://drive.google.com/file/d/0B-zaX1epwpwJUV85NVlqaE1JVWs/view?usp=sharing)<br/>
 
 ##QA Session##
 ##Categories##
