@@ -1,4 +1,7 @@
-Point Based System: Compare phones, names, addresses, gender, and DOB
+# General
+1. Point Based System: Compare phones, names, addresses, gender, and DOB
+
+2. Records that are near the threshold of being matches, but are not solidly so will be placed in a pool that can be viewed, showing records that did not match and the fields that differed between them. This threshold for similarities should be adjustable by the customer. 
 
 # Names
 1. A name with MD or Dr appended or perpended will be considered the same name as the same name without a title.
@@ -18,6 +21,3 @@ Point Based System: Compare phones, names, addresses, gender, and DOB
 1. If two records differ in phone only, then they will be considered the same person. 
 
 2. If the difference between two phone numbers is a whole factor of 10 (meaning the difference between two digits in their respective phone numbers is one) then we will consider those the same phone numbers, given sufficient evidence in other regards.
-
-# General
-1. Records that are near the threshold of being matches, but are not solidly so will be placed in a pool that can be viewed, showing records that did not match and the fields that differed between them. This threshold for similarities should be adjustable by the customer. 
