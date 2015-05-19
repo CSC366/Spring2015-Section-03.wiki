@@ -9,7 +9,7 @@
 
  * [List of Providers: Providers.tsv (~9Meg)](http://users.csc.calpoly.edu/~dekhtyar/366-Spring2015/project/03/data/Providers.tsv)
  * [List of Specializations: Specialties.tsv (~89Kb)](http://www.csc.calpoly.edu/~dekhtyar/366-Spring2015/project/03/data/Specialties.tsv)
-
+ * [Additional Set of Specialities (~420KB)](http://www.nucc.org/images/stories/CSV/nucc_taxonomy_150.csv) from NUCC
 
 **Teams**
 
