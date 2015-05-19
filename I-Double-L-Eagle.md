@@ -28,4 +28,4 @@
 * [Demo File](https://drive.google.com/open?id=0B2CkoBzPz536ajFoRUhRV2k5Qms&authuser=0)
 
 ## Lab 6
-[Full Rules Document Here](https://docs.google.com/document/d/1GhYQ9oTLdPShRUDL3rxD3YVAyoCkDVM1DmtpQ56z6G4/edit?usp=sharing)
+* [Full Rules Document Here](https://docs.google.com/document/d/1GhYQ9oTLdPShRUDL3rxD3YVAyoCkDVM1DmtpQ56z6G4/edit?usp=sharing)
