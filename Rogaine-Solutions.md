@@ -6,6 +6,7 @@
  * [Q&A](#qa)
  * [Lab 2/3 : Database Design](#lab2)
  * [Lab 5: Database Design PDF](https://drive.google.com/file/d/0BxJTN3MYFXFULWFuXzBYa1JtUVk/view?usp=sharing)
+ * [Lab 6: Business Rules](#lab6)
  * [Changelog](https://github.com/CSC366/Spring2015-Section-03/wiki/Rogaine-Solutions-DDB-Changelog)
 
 
@@ -57,3 +58,8 @@
 [Click here to view the document](https://github.com/CSC366/Spring2015-Section-03/wiki/Rogaine-Solutions-Database-Design-Document)
 
 [Click here to view the final design document (PDF)](https://drive.google.com/file/d/0BxJTN3MYFXFULWFuXzBYa1JtUVk/view?usp=sharing)
+
+<a name="lab6"/>
+##Lab 6: Business Rules
+
+[Click here to view the document](https://drive.google.com/file/d/0BxJTN3MYFXFUNi1HcVBlR3dTN2M/view?usp=sharing)
