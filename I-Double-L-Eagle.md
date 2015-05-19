@@ -29,3 +29,4 @@
 
 ## Lab 6
 * [Full Rules Document Here](https://docs.google.com/document/d/1GhYQ9oTLdPShRUDL3rxD3YVAyoCkDVM1DmtpQ56z6G4/edit?usp=sharing)
+* [Comparison Point Values](https://docs.google.com/spreadsheets/d/1WeejboR6qOMhSmg6ZAtKIyWLSLp0pzI1ReV2AExihfk/edit?usp=sharing)
