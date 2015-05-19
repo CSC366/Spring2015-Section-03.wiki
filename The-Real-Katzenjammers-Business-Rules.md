@@ -15,7 +15,7 @@ Points:
 If two records match in everything but name, they will be put in a “suspicious” pool to be checked by Gaine employees.
 Points:
 
-Names will be compared using Edit distance and Double Metaphone. 
+Names will be compared using Edit distance and Double Metaphone.  A percentage of points will be awarded based on the two strings' match percentage. For example, if a name string has a 70% match to the target string, then it gets 70% of points it would have receive had they had been an exact match.
 Points: 
 
 If names are similar but not the same, and all other information indicates a match, we can put the potential match in a “suspicious” pool to be checked by Gaine employees(We can try this one out. If it ends up creating too many records in the pool we can scrap this rule.)
