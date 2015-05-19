@@ -1,10 +1,12 @@
 # General
-1. Point Based System: Compare phones, names, addresses, gender, and DOB
+1. Point Based System: Compare phones, names, addresses, gender, and DOB for a certain threshold and once they are past the threshold then stop comparisons.   
 
 2. Records that are near the threshold of being matches, but are not solidly so will be placed in a pool that can be viewed, showing records that did not match and the fields that differed between them. This threshold for similarities should be adjustable by the customer. 
 
 # Names
-1. A name with MD or Dr appended or perpended will be considered the same name as the same name without a title.
+1. A name with prefixes (MD, Dr, RN, Chiropractor, ... etc.) appended or perpended will be considered the same name as the name without a title.
+
+1.5. If phone, DOB, and gender are sufficiently similar then even two providers with completely different prefixes will be considered the same person.
   
 2. If two records match in everything but name, they will be put in a “suspicious” pool to be checked by Gaine employees.
 
