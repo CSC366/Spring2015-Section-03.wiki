@@ -5,6 +5,8 @@
 * Kevin Tom
 * Joey Wilson
 
+###Business Rules
+[Business rules] (https://docs.google.com/document/d/1ePMB4GpIjIBsVDHL6NW96cTU_fj0D-Fl1V89OaaRQLI/edit?usp=sharing)
 ###Lab 5 Deliverables
 * [lab5-EBDB pdf](https://drive.google.com/file/d/0BxSsXWxuN0UkcFNjbXM5RlBmNjA/view?usp=sharing)
 * [DB-setup] (https://drive.google.com/file/d/0BxSsXWxuN0UkbENWby14ZmVwcWs/view?usp=sharing)
