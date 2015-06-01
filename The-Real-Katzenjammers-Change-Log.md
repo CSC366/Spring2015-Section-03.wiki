@@ -43,3 +43,7 @@ DB-cleanup Changed. Now reflects the re-written Logical Database Design Document
 ER Diagram Modified. Relationship between Provider and Phone removed.
 
 ER Diagram Modified. Phone Is now a weak entity set owned by Master.
+
+##May 31
+
+Class Skeletons created
