@@ -1,6 +1,12 @@
 # MDM Final Report
+
+## Final Report
 [Report](https://drive.google.com/open?id=0B42DMxESsJa-eEMyOGhlYnNCdW8&authuser=0)
 
-# SQL Statements
+## DDL Commands to Build Tables
+http://collabedit.com/vbfcb
 
-# Data Files
+## DDL Commands to Delete Tables
+http://collabedit.com/nxr5k
+
+## Data Files
