@@ -4,9 +4,9 @@
 [Report](https://drive.google.com/open?id=0B42DMxESsJa-eEMyOGhlYnNCdW8&authuser=0)
 
 ## DDL Commands to Build Tables
-http://collabedit.com/vbfcb
+[Build Tables](http://collabedit.com/vbfcb)
 
 ## DDL Commands to Delete Tables
-http://collabedit.com/nxr5k
+[Delete Tables](http://collabedit.com/nxr5k)
 
 ## Data Files
