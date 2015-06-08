@@ -7,6 +7,7 @@
  * [Lab 2/3 : Database Design](#lab2)
  * [Lab 5: Database Design PDF](https://drive.google.com/file/d/0BxJTN3MYFXFULWFuXzBYa1JtUVk/view?usp=sharing)
  * [Lab 6: Business Rules](#lab6)
+ * [Final Deliverables](#deliverable)
  * [Changelog](https://github.com/CSC366/Spring2015-Section-03/wiki/Rogaine-Solutions-DDB-Changelog)
 
 
@@ -63,3 +64,11 @@
 ##Lab 6: Business Rules
 
 [Click here to view the document](https://drive.google.com/file/d/0BxJTN3MYFXFUNi1HcVBlR3dTN2M/view?usp=sharing)
+
+<a name="deliver"/>
+## Final Deliverables
+
+* [ZIP File](https://drive.google.com/file/d/0BxJTN3MYFXFUU1VTbU5veVItT00/view?usp=sharing)
+  Contains PDF report, SQL create statements, and data extract files.
+* [PDF Report](https://drive.google.com/file/d/0BxJTN3MYFXFUWnhDNXV1cE5JMFE/view?usp=sharing)
+  Contains just the PDF report, with SQL create statements in body, and links to data extract files.
