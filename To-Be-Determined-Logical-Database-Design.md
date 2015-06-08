@@ -1,15 +1,38 @@
 # Database Description
 ## Tables
-### Provider
-- _SourceID_ : int (PK)
+### Sources
+- _ID_ : int (PK)
 - _Type_ : varchar
 - _Name_ : varchar
 - _Gender_ : varchar
-- _DateOfBirth_ : date
+- _DateOfBirth_ : varchar
+- _IS_SOLE_PROPRIETOR_ : bool
+- _Mailing_Street_ : varchar
+- _Mailing_Unit_ : varchar
+- _Mailing_City_ : varchar
+- _Mailing_Region_ : varchar
+- _Mailing_PostCode_ : varchar
+- _Mailing_County_ : varchar
+- _Mailing_Country_ : varchar
+- _Practice_Street_ : varchar
+- _Practice_Unit_ : varchar
+- _Practice_City_ : varchar
+- _Practice_Region_ : varchar
+- _Practice_PostCode_ : varchar
+- _Practice_County_ : varchar
+- _Practice_Country_ : varchar
+- _Primary_Phone_ : varchar
+- _Primary_Specialty_ : varchar
+- _Secondary_Specialty_ : varchar
+
+### Individuals
+- _SourceID_ : int (PK)
+- _Gender_ : varchar
+- _DateOfBirth_ : varchar
 - _IsSoleProprietor_ : boolean
-- _MailingAddressID_ : int (FK -> Location.SourceID)
-- _PracticeAddressID_ : int (FK -> Location.SourceID)
-- _Phone_ : varchar
+- _PrimarySpecialty_ : varchar
+- _SecondarySpecialty_ : varchar
+- _SourceID_ : int (FK -> Sources.ID)
 
 ### Location
 - _LocationID_ : int (PK)
