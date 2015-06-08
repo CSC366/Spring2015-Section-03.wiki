@@ -26,20 +26,18 @@
 - _Secondary_Specialty_ : varchar
 
 ### Individuals
-- _SourceID_ : int (PK)
+- _SourceID_ : int (PK) (FK -> Sources.ID)
 - _Gender_ : varchar
 - _DateOfBirth_ : varchar
 - _IS_SOLE_PROPRIETOR_: boolean
 - _Primary_Specialty_ : varchar
 - _Secondary_Specialty_ : varchar
-- _SourceID_ : int (FK -> Sources.ID)
 
 ### Organizations
-- _SourceID_ : int (PK)
+- _SourceID_ : int (PK) (FK -> Sources.ID)
 - _IS_SOLE_PROPRIETOR_: boolean
 - _Primary_Specialty_ : varchar
 - _Secondary_Specialty_ : varchar
-- _SourceID_ : int (FK -> Sources.ID)
 
 
 ### Specialties
@@ -60,24 +58,62 @@
 - _Country_ : varchar
 
 ### LocatedAt
-- _SourceID_ : int (PK)
-- _Location_ : int
-- _isMailing_ : boolean
-- _SourceID_ : int (FK -> Sources.ID)
+- _SourceID_ : int (PK) (FK -> Sources.ID)
 - _Location_ : int (FK -> Locations.ID)
+- _isMailing_ : boolean
 
 ### Names
 - _ID_ : int (PK)
 - _Name_ : varchar
 
 ### hasName
-- _SourceID_ : int
-- _Name_ : int
-- _isFirstName_ : boolean
-- _isMiddleName_ : boolean
 - _SourceID_ : int (FK -> Sources.ID)
 - _Name_ : int (FK -> Names.ID)
-- _SourceID, isFirstName, isMiddleName_ : (PK)
+- _isFirstName_ : boolean
+- _isMiddleName_ : boolean
+- _(SourceID, isFirstName, isMiddleName)_ : (PK)
+
+### Titles
+- _ID_ : int (PK)
+- _Title_ : varchar
+
+### hasTitle
+- _SourceID_ : int (FK -> Sources.ID)
+- _Title_ : int (FK -> Titles.ID)
+- _isPrefix_ : boolean
+- _(SourceID, isPrefix)_ : (PK)
+
+### Credentials
+- _ID_ : int (PK)
+- _Credential_ : varchar
+
+### hasCredential
+- _SourceID_ : int (FK -> Sources.ID)
+- _Credential_ : int (FK -> Credentials.ID)
+- _(SourceID, Credential)_ : (PK)
+
+### PhoneNumbers
+- _ID_ : int (PK)
+- _Number_ : int
+
+### hasNumber
+- _SourceID_ : int (PK) (FK -> Sources.ID)
+- _PhoneNumber_ : int (FK -> PhoneNumbers.ID)
+
+### Rules
+- _ID_ : int (PK)
+- _Title_ : varchar
+- _Description_ : varchar
+- _PythonRule_ : varchar
+- _Points_ : int
+- _Type_ : varchar
+
+### MatchedRules
+- _ID_ : int (PK)
+- _LHS_ : int (FK -> Sources.ID)
+- _RHS_ : int (FK -> Sources.ID)
+- _Rule_ : int (FK -> Rules.ID)
+- _Result_ : boolean
 
 ### Master
 - _MDMID_ : int (PK)
