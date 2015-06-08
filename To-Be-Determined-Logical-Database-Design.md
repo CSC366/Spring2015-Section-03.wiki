@@ -115,28 +115,27 @@
 - _Rule_ : int (FK -> Rules.ID)
 - _Result_ : boolean
 
-### Master
-- _MDMID_ : int (PK)
-- _TypeSourceID_ : int (FK -> Provider.SourceID)
-- _NameSourceID_ : int (FK -> Provider.SourceID)
-- _GenderSourceID_ : int (FK -> Provider.SourceID)
-- _PhoneSourceID_ : int (FK -> Provider.SourceID)
-- _DateOfBirthSourceID_ : int (FK -> Provider.SourceID)
-- _IsSoleProprietorSourceID_ : int (FK -> Provider.SourceID)
+### MatchedResults
+- _ID_ : int (PK)
+- _LHS_ : int (FK -> Sources.ID)
+- _RHS_ : int (FK -> Sources.ID)
+- _Total_ : boolean
 
-### Audit
-- _AuditID_ : int (PK)
-- _SourceID_ : int (FK -> Provider.SourceID)
-- _MDMID_ : int (FK -> Master.MDMID)
-- _Justification_ : varchar
-- _Timestamp_ : datetime
-
-### SpecializesIn
-- _SpecialtyCode_ : int (FK -> Specialty.SpecialtyCode)
-- _SourceID_ : int (FK -> Provider.SourceID)
-- _IsPrimary_ : boolean
-- _MDMID_ : int (FK -> Master.MDMID)
-[PK (_SpecialtyCode_, _SourceID_, _IsPrimary_)]
+### MasteredRecords
+- _ID_ : int (PK)
+- _Type_ : int
+- _Prefix_ : varchar
+- _First_ : varchar
+- _Middle_ : varchar
+- _Last_ : varchar
+- _Suffix_ : varchar
+- _Credential_ : varchar
+- _Gender_ : varchar
+- _DateOfBirth_ : date
+- _Is_Sole_Proprietor_ : boolean
+- _Primary_Phone_ : varchar
+- _Primary_Specialty_ : varchar
+- _Secondary_Specialty_ : varchar
 
 
 ---
