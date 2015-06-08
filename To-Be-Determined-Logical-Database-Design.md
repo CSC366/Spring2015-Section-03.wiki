@@ -29,13 +29,28 @@
 - _SourceID_ : int (PK)
 - _Gender_ : varchar
 - _DateOfBirth_ : varchar
-- _IsSoleProprietor_ : boolean
-- _PrimarySpecialty_ : varchar
-- _SecondarySpecialty_ : varchar
+- _IS_SOLE_PROPRIETOR_: boolean
+- _Primary_Specialty_ : varchar
+- _Secondary_Specialty_ : varchar
 - _SourceID_ : int (FK -> Sources.ID)
 
-### Location
-- _LocationID_ : int (PK)
+### Organizations
+- _SourceID_ : int (PK)
+- _IS_SOLE_PROPRIETOR_: boolean
+- _Primary_Specialty_ : varchar
+- _Secondary_Specialty_ : varchar
+- _SourceID_ : int (FK -> Sources.ID)
+
+
+### Specialties
+- _Parent_Id_ : int
+- _ID_ : int (PK)
+- _Title_ : varchar
+- _Code_ : varchar
+- _Definition_ : varchar
+
+### Locations
+- _ID_ : int (PK)
 - _Street_ : varchar
 - _Unit_ : varchar
 - _City_ : varchar
@@ -43,13 +58,26 @@
 - _PostCode_ : varchar
 - _County_ : varchar
 - _Country_ : varchar
-- _ProviderID_ : int (FK -> Provider.SourceID)
-- _IsMailingAddress_ : boolean
-- _MDMID_ : int (FK -> Master.MDMID)
 
-### Specialty
-- _SpecialtyCode_ : int (PK)
+### LocatedAt
+- _SourceID_ : int (PK)
+- _Location_ : int
+- _isMailing_ : boolean
+- _SourceID_ : int (FK -> Sources.ID)
+- _Location_ : int (FK -> Locations.ID)
+
+### Names
+- _ID_ : int (PK)
 - _Name_ : varchar
+
+### hasName
+- _SourceID_ : int
+- _Name_ : int
+- _isFirstName_ : boolean
+- _isMiddleName_ : boolean
+- _SourceID_ : int (FK -> Sources.ID)
+- _Name_ : int (FK -> Names.ID)
+- _SourceID, isFirstName, isMiddleName_ : (PK)
 
 ### Master
 - _MDMID_ : int (PK)
