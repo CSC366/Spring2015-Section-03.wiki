@@ -14,6 +14,7 @@
 [Lab 3](#lab-3)<br/>
 [Lab 5](#lab-5)<br/>
 [Lab 6](#lab-6)<br/>
+[Final Deliverables](#final-deliverables)<br/>
 
 ###Lab 2###
 [E-R Schema](https://docs.google.com/document/d/1ajHTmN3TMP8QFxj-D3qVeky8_DZZQo8y1aaq-wSMXSo/pub)<br/>
@@ -43,14 +44,14 @@ Raw data successfully loaded.<br/>
 [Business Rules](https://drive.google.com/file/d/0B-zaX1epwpwJUV85NVlqaE1JVWs/view?usp=sharing)<br/>
 
 ###Final Deliverables###
-[Mastered Data](https://drive.google.com/file/d/0B1IwVHgOM9-eMzBBdWljblhPVnc/view?usp=sharing)<br/>
+[Mastered Data](https://drive.google.com/file/d/0B-zaX1epwpwJZjMwMkU3ZWFkcEE/view?usp=sharing)<br/>
 [Crosswalk](https://drive.google.com/file/d/0B1IwVHgOM9-eekVMaENvT2Itclk/view?usp=sharing)<br/>
 [Addresses](https://drive.google.com/file/d/0B1IwVHgOM9-edEtCY3oyMmd4STA/view?usp=sharing)<br/>
 [Audit Readme](https://drive.google.com/file/d/0B1IwVHgOM9-eSlNhbjFZYmItd1E/view?usp=sharing)<br/>
 [Audit](https://drive.google.com/file/d/0B1IwVHgOM9-eMUNkMmtIUExPNTQ/view?usp=sharing)<br/>
 
 [Source code](https://github.com/mikehas/MDM)<br/>
-[Design Document](https://drive.google.com/file/d/0B-zaX1epwpwJZjMwMkU3ZWFkcEE/view?usp=sharing)<br/>
+[Design Document](https://drive.google.com/file/d/0B1IwVHgOM9-eblU5R3FlQWZ5SlU/view?usp=sharing)<br/>
 
 ##QA Session##
 ##Categories##
