@@ -24,9 +24,12 @@
 * [DB-setup](https://drive.google.com/file/d/0B89xIuemlOYSdU1naGlLVTVFak0/view?usp=sharing)
 * [DB-cleanup](https://drive.google.com/file/d/0B4pfMkYKlUqoamxGMGlTdlJaY0U/view?usp=sharing)
 
-## Demo
-* [Demo File](https://drive.google.com/open?id=0B2CkoBzPz536ajFoRUhRV2k5Qms&authuser=0)
-
 ## Lab 6
 * [Full Rules Document Here](https://docs.google.com/document/d/1GhYQ9oTLdPShRUDL3rxD3YVAyoCkDVM1DmtpQ56z6G4/edit?usp=sharing)
 * [Comparison Point Values](https://docs.google.com/spreadsheets/d/1WeejboR6qOMhSmg6ZAtKIyWLSLp0pzI1ReV2AExihfk/edit?usp=sharing)
+
+## Demo
+* [Demo File](https://drive.google.com/open?id=0B2CkoBzPz536ajFoRUhRV2k5Qms&authuser=0)
+
+## Final Deliverable
+* [Flat TXT Files](https://drive.google.com/folderview?id=0B4pfMkYKlUqofkM0anQ0a0J2T3FUbmVpT2E2N1JpV2E3M2MyRkMtU0I2MTFFY0M2Q0FlNHc&usp=sharing)
