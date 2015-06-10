@@ -6,11 +6,9 @@
 * Joey Wilson
 
 ###Final Deliverable
-[Script To Load Source Providers](https://drive.google.com/file/d/0B-y8GlW3hJO4WVhVWlk2UUhHNkU/view?usp=sharing)
-
-[Create Table Statements](https://drive.google.com/file/d/0B-y8GlW3hJO4bUJGUHZIQ1RIUnM/view?usp=sharing)
-
-[Delete Table Statements](https://drive.google.com/file/d/0B-y8GlW3hJO4QWdvdEJwMXNEcUE/view?usp=sharing)
+* [Script To Load Source Providers](https://drive.google.com/file/d/0B-y8GlW3hJO4WVhVWlk2UUhHNkU/view?usp=sharing)
+* [Create Table Statements](https://drive.google.com/file/d/0B-y8GlW3hJO4bUJGUHZIQ1RIUnM/view?usp=sharing)
+* [Delete Table Statements](https://drive.google.com/file/d/0B-y8GlW3hJO4QWdvdEJwMXNEcUE/view?usp=sharing)
 
 
 [Audit File Format](https://drive.google.com/file/d/0B-y8GlW3hJO4LVQ2eGlxMlV4YW8/view?usp=sharing)
