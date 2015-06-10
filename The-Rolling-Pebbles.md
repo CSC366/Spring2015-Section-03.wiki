@@ -50,7 +50,7 @@ Raw data successfully loaded.<br/>
 [Audit Readme](https://drive.google.com/file/d/0B1IwVHgOM9-eSlNhbjFZYmItd1E/view?usp=sharing)<br/>
 [Audit](https://drive.google.com/file/d/0B1IwVHgOM9-eMUNkMmtIUExPNTQ/view?usp=sharing)<br/>
 
-[Source code](https://github.com/mikehas/MDM)<br/>
+[Source code](https://github.com/mikehas/MDM) (SQL scripts live under www/scripts directory)<br/>
 [Design Document](https://drive.google.com/file/d/0B1IwVHgOM9-eQjJxRmkyX1FiQXc/view?usp=sharing)<br/>
 
 ##QA Session##
