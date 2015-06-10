@@ -6,7 +6,7 @@
 * Joey Wilson
 
 ###Final Deliverable
-Flat txt files (Pending)
+Flat txt files (Pending, taking a while to run)
 
 ###Lab 6
 [Business rules] (https://docs.google.com/document/d/1ePMB4GpIjIBsVDHL6NW96cTU_fj0D-Fl1V89OaaRQLI/edit?usp=sharing)
