@@ -16,8 +16,8 @@
 - [Lab 6: Draft Business Rules](https://drive.google.com/file/d/0B7Sqimv9okgPbHU0dXUtcDVOM00/view?usp=sharing)
 - Final Project Submissions:
   * Appendix B―Data Tables
-    - [Masters_20150609232136.txt](https://raw.githubusercontent.com/CSC366/Spring2015-Section-03/master/automatons/Masters_20150609232136.txt)
-    - [Crosswalk_20150609232136.txt](https://raw.githubusercontent.com/CSC366/Spring2015-Section-03/master/automatons/Crosswalk_20150609232136.txt)
-    - [Address_20150609232136.txt](https://raw.githubusercontent.com/CSC366/Spring2015-Section-03/master/automatons/Address_20150609232136.txt)
-    - [README_EXTRACT_20150609232136.txt](https://raw.githubusercontent.com/CSC366/Spring2015-Section-03/master/automatons/README_EXTRACT_20150609232136.txt)
-    - [Audit_20150609232136.txt](https://raw.githubusercontent.com/CSC366/Spring2015-Section-03/master/automatons/Audit_20150609232136.txt)
+    - [Masters_20150610073430.txt](https://raw.githubusercontent.com/CSC366/Spring2015-Section-03/master/automatons/Masters_20150610073430.txt)
+    - [Crosswalk_20150610073430.txt](https://raw.githubusercontent.com/CSC366/Spring2015-Section-03/master/automatons/Crosswalk_20150610073430.txt)
+    - [Address_20150610073430.txt](https://raw.githubusercontent.com/CSC366/Spring2015-Section-03/master/automatons/Address_20150610073430.txt)
+    - [README_EXTRACT_20150610073430.txt](https://raw.githubusercontent.com/CSC366/Spring2015-Section-03/master/automatons/README_EXTRACT_20150610073430.txt)
+    - [Audit_20150610073430.txt](https://raw.githubusercontent.com/CSC366/Spring2015-Section-03/master/automatons/Audit_20150610073430.txt)
