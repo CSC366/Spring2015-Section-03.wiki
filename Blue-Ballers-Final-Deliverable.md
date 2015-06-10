@@ -22,4 +22,4 @@
 
 [Mastered Providers](https://drive.google.com/open?id=0Bzm6K6G240tmRkc5T3FUTk1leDQ&authuser=0)
 
-[For python code and other files not mentioned above](https://drive.google.com/file/d/0Bzm6K6G240tmRkc5T3FUTk1leDQ/view?usp=sharing)
+[For python code and other files not mentioned above](https://drive.google.com/folderview?id=0Bzm6K6G240tmflZwNFlfc3RzdmxCek9YUktHVnZKOHpNOHcwcWJHd1AtRUlyYnJUVTNFLUk&usp=sharing)
