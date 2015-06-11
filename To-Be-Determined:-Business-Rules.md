@@ -10,6 +10,10 @@
 
     They represent different providers.
 
+  Points:
+
+    5
+
 **Rule 2**
 
   Premise:
@@ -19,6 +23,10 @@
   Conclusion:
 
     They represent the same individual provider.
+
+  Points:
+
+    5
 
 **Rule 3**
 
@@ -30,6 +38,10 @@
 
     They represent the same individual provider.
 
+  Points:
+
+    1
+
 **Rule 4**
 
   Premise:
@@ -40,6 +52,10 @@
 
     They represent the same individual.
 
+  Points:
+
+    1
+
 **Rule 5**
 
   Premise:
@@ -49,6 +65,7 @@
   Conclusion:
 
     They represent the same individual. 
+
 
 **Rule 6**
 
