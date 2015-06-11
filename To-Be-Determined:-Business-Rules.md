@@ -1,3 +1,4 @@
+**Individual Rules**
 **Rule 1**
 
   Premise:
