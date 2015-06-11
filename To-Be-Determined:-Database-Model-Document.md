@@ -10,29 +10,29 @@ Ian Kingsbury
 ## Entity Sets ##
 
 **Sources**
-+ID+ : number
-Type : string
-Name : string
-Gender : string
-DateOfBirth : string
-Is Sole Proprietor : string
-Mailing Street : string
-Mailing Unit : string
-Mailing City : string
-Mailing Region : string
-Mailing Post Code  : string
-Mailing County : string
-Mailing Country : string
-Practice Street : string
-Practice Unit : string
-Practice City : string
-Practice Region : string
-Practice Post Code  : string
-Practice County : string
-Practice Country : string
-Primary Phone : string
-Primary Specialty : string
-Secondary Specialty  : string
+- +ID+ : number
+- Type : string
+- Name : string
+- Gender : string
+- DateOfBirth : string
+- Is Sole Proprietor : string
+- Mailing Street : string
+- Mailing Unit : string
+- Mailing City : string
+- Mailing Region : string
+- Mailing Post Code  : string
+- Mailing County : string
+- Mailing Country : string
+- Practice Street : string
+- Practice Unit : string
+- Practice City : string
+- Practice Region : string
+- Practice Post Code  : string
+- Practice County : string
+- Practice Country : string
+- Primary Phone : string
+- Primary Specialty : string
+- Secondary Specialty  : string
 
 **Provider:**
 +Source ID+:number, 
