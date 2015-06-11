@@ -10,46 +10,46 @@ Ian Kingsbury
 ## Entity Sets ##
 
 **Source:**
-+ID+ : number, 
-Type : string, 
-Name : string, 
-Gender : string, 
-DateOfBirth : string, 
-Is Sole Proprietor : boolean, 
-Mailing Street : string, 
-Mailing Unit : string, 
-Mailing City : string, 
-Mailing Region : string, 
-Mailing Post Code  : string, 
-Mailing County : string, 
-Mailing Country : string, 
-Practice Street : string, 
-Practice Unit : string, 
-Practice City : string, 
-Practice Region : string, 
-Practice Post Code  : string, 
-Practice County : string, 
-Practice Country : string, 
-Primary Phone : string, 
-Primary Specialty : string, 
-Secondary Specialty  : string
++ID+:number, 
+Type:string, 
+Name:string, 
+Gender:string, 
+DateOfBirth:string, 
+Is Sole Proprietor:boolean, 
+Mailing Street:string, 
+Mailing Unit:string, 
+Mailing City:string, 
+Mailing Region:string, 
+Mailing Post Code:string, 
+Mailing County:string, 
+Mailing Country:string, 
+Practice Street:string, 
+Practice Unit:string, 
+Practice City:string, 
+Practice Region:string, 
+Practice Post Code:string, 
+Practice County:string, 
+Practice Country:string, 
+Primary Phone:string, 
+Primary Specialty:string, 
+Secondary Specialty:string
 
 **Individual:**
-+Source ID+ : number, 
-Gender : string, 
-Date of Birth : date, 
-Is Sole Proprietor : boolean, 
-Primary Specialty : string, 
-Secondary Specialty : string
++Source ID+:number, 
+Gender:string, 
+Date of Birth:date, 
+Is Sole Proprietor:boolean, 
+Primary Specialty:string, 
+Secondary Specialty:string
 
 **Organization:**
-+Source ID+ : number, 
-Is Sole Proprietor : boolean, 
-Primary Specialty : string, 
-Secondary Specialty : string
++Source ID+:number, 
+Is Sole Proprietor:boolean, 
+Primary Specialty:string, 
+Secondary Specialty:string
 
 **Location:**
-+Source ID+:number,
++ID+:number,
 Street:string, 
 Unit:string, 
 City:string, 
@@ -73,6 +73,38 @@ Mailing Address:string,
 Practice Address:string, 
 Phone:string, 
 Specialty:string
+
+**Name:**
++ID+:number, 
+Name:string
+
+**Title:**
++ID+:number, 
+Title:string
+
+**Credential:**
++ID+:number, 
+Credential:string
+
+**Phone Number:**
++ID+:number
+Number:number
+
+**Mastered Record:**
++ID+:number, 
+Type:number, 
+Prefix:string, 
+First:string, 
+Middle:string, 
+Last:string, 
+Suffix:string, 
+Credential:string, 
+Gender:string, 
+Date Of Birth:date, 
+Is Sole Proprietor:boolean, 
+Primary Phone:string, 
+Primary Specialty:string, 
+Secondary Specialty:string
 
 **Audit:**
 +Audit ID+:number, 
