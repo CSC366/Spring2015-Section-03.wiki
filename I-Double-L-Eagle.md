@@ -32,8 +32,8 @@
 * [Demo File](https://drive.google.com/open?id=0B2CkoBzPz536ajFoRUhRV2k5Qms&authuser=0)
 
 ## Final Deliverable
-**Updated 9 Jun 2015**
-* [Final Document](https://drive.google.com/open?id=1PsRlCwFBhv_QsglUVK9LEwHzE_F_bxtMjbaIYoiZO6w&authuser=0)
+**Updated 10 Jun 2015**
+* [Final Document](https://docs.google.com/document/d/1PsRlCwFBhv_QsglUVK9LEwHzE_F_bxtMjbaIYoiZO6w/edit?usp=sharing)
 
 * [Flat TXT Files](https://drive.google.com/folderview?id=0B4pfMkYKlUqofkM0anQ0a0J2T3FUbmVpT2E2N1JpV2E3M2MyRkMtU0I2MTFFY0M2Q0FlNHc&usp=sharing)    
 
