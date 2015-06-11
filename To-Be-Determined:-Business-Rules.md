@@ -58,6 +58,9 @@
 
     They represent the same individual. 
 
+
+**Organization Rules**
+
 **Rule 7**
 
   Premise:
