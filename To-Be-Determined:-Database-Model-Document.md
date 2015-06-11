@@ -9,45 +9,44 @@ Ian Kingsbury
 
 ## Entity Sets ##
 
-**Sources**
-- +ID+ : number
-- Type : string
-- Name : string
-- Gender : string
-- DateOfBirth : string
-- Is Sole Proprietor : string
-- Mailing Street : string
-- Mailing Unit : string
-- Mailing City : string
-- Mailing Region : string
-- Mailing Post Code  : string
-- Mailing County : string
-- Mailing Country : string
-- Practice Street : string
-- Practice Unit : string
-- Practice City : string
-- Practice Region : string
-- Practice Post Code  : string
-- Practice County : string
-- Practice Country : string
-- Primary Phone : string
-- Primary Specialty : string
-- Secondary Specialty  : string
-
-**Provider:**
-+Source ID+:number, 
-Type:string, 
-Name:string, 
-Is Sole Proprietor:{true, false}, 
-Phone:string
+**Source:**
++ID+ : number, 
+Type : string, 
+Name : string, 
+Gender : string, 
+DateOfBirth : string, 
+Is Sole Proprietor : boolean, 
+Mailing Street : string, 
+Mailing Unit : string, 
+Mailing City : string, 
+Mailing Region : string, 
+Mailing Post Code  : string, 
+Mailing County : string, 
+Mailing Country : string, 
+Practice Street : string, 
+Practice Unit : string, 
+Practice City : string, 
+Practice Region : string, 
+Practice Post Code  : string, 
+Practice County : string, 
+Practice Country : string, 
+Primary Phone : string, 
+Primary Specialty : string, 
+Secondary Specialty  : string
 
 **Individual:**
-+Source ID+:number, 
-Gender:string, 
-Date of Birth:date
++Source ID+ : number, 
+Gender : string, 
+Date of Birth : date, 
+Is Sole Proprietor : boolean, 
+Primary Specialty : string, 
+Secondary Specialty : string
 
 **Organization:**
-+Source ID+:number
++Source ID+ : number, 
+Is Sole Proprietor : boolean, 
+Primary Specialty : string, 
+Secondary Specialty : string
 
 **Location:**
 +Source ID+:number,
