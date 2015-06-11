@@ -37,6 +37,4 @@
 
 * [Flat TXT Files](https://drive.google.com/folderview?id=0B4pfMkYKlUqofkM0anQ0a0J2T3FUbmVpT2E2N1JpV2E3M2MyRkMtU0I2MTFFY0M2Q0FlNHc&usp=sharing)    
 
-> Please note: Data processing was slower than anticipated thus, we have only a partial data set in the above files. These will be updated with full data sets ASAP.
-
 * [SQL Scripts](https://drive.google.com/folderview?id=0Bws-wv4fKBRqfld5RWk3cDk3WFg2aVlVLTk4THFOUy1nRDVNXzdKV3R0Ykg3UzVWZTA2RG8&usp=sharing)
