@@ -77,7 +77,8 @@ Number:number
 Title:string,
 Description:string,
 PythonRule:string,
-Points:number
+Points:number,
+Type:string
 
 **Matched Results:**
 +LHS+:number
