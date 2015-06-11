@@ -114,12 +114,29 @@ Justification:string,
 Timestamp:time
 
 ## Relationship Sets ##
+**Located At (Many Sources-to-Many Locations):**
+is Mailing Address:boolean
 
-**Specializes In (Many-to-Many):**
-is Primary
+**Has Name (Many Sources-to-Many Names):**
+is First Name:boolean, 
+is Middle Name:boolean
 
-**Located At (Many-to-Many):**
-is Mailing Address
+**Has Title (Many Sources-to-Many Titles):**
+is Prefix:boolean
+
+**Has Credential (Many Sources-to-Many Credentials):**
+no clarifying attributes
+
+**Has Number (Many Sources-to-Many Numbers):**
+no clarifying attributes
+
+**Matched Rules (Many Sources-to-Many Rules):**
+ID:number, 
+Result:boolean
+
+**Matched Results (Many Sources-to-Many Sources):**
+ID:number,
+Total:boolean
 
 **Transformed Into (One-to-One):**
 no clarifying attributes
