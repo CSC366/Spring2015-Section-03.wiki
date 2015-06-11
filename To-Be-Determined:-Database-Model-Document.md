@@ -58,22 +58,6 @@ Post Code:string,
 County:string, 
 Country:string
 
-**Specialty:**
-+Specialty Code+:number, 
-Name:string
-
-**Master:**
-+MDM ID+:number, 
-Type:string, 
-Name:string, 
-Gender:string, 
-Date of Birth:date, 
-Is Sole Proprietor:boolean, 
-Mailing Address:string, 
-Practice Address:string, 
-Phone:string, 
-Specialty:string
-
 **Name:**
 +ID+:number, 
 Name:string
@@ -106,12 +90,6 @@ Primary Phone:string,
 Primary Specialty:string, 
 Secondary Specialty:string
 
-**Audit:**
-+Audit ID+:number, 
-Source ID:number, 
-MDM ID:number, 
-Justification:string, 
-Timestamp:time
 
 ## Relationship Sets ##
 **Located At (Many Sources-to-Many Locations):**
@@ -142,9 +120,6 @@ Total:boolean
 no clarifying attributes
 
 **Matched (Many-to-One):**
-no clarifying attributes
-
-**Consolidation (One-to-One):**
 no clarifying attributes
 
 ## Class Hierarchies ##
