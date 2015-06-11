@@ -1,137 +1,187 @@
 **Individual Rules**
 
-**Rule 1**
+**Individual Provider Match**
 
   Premise:
 
-    Two records have different Types.
+    Two records have the same primary_specialty, practice_street, practice_unit, practice_city, and gender.
 
   Conclusion:
 
-    They represent different providers.
+    Represent same individual provider.
 
   Points:
 
     5
 
-**Rule 2**
+**Individual Provider Match 2**
 
   Premise:
 
-    Two records have the same Primary_Specialty and Practice Street, Unit, City match and Type is Individual and DateofBirth and gender match.
+    Two records have the same practice_street, practice_unit, practice_region, first_name, last_name, and primary_specialty
 
   Conclusion:
 
-    They represent the same individual provider.
+    Represent same individual provider.
 
   Points:
 
     5
 
-**Rule 3**
+**Individual Provider Match 3**
 
   Premise:
 
-    Two records match in street, unit, and region (practice or mailing) and primary specialty.
+    Two records match in primary_specialty
 
   Conclusion:
 
-    They represent the same individual provider.
+    small point matches
 
   Points:
 
     1
 
-**Rule 4**
+**Individual Provider Match 4**
 
   Premise:
 
-    Two records have the same specialty.
+    Two records have the same practice_unit and practice_region
 
   Conclusion:
 
-    They represent the same individual.
+    small point matches
 
   Points:
 
     1
 
-**Rule 5**
+**Individual Provider Match 5**
 
   Premise:
 
-    Two records have same practice unit, and practice region.
+    Two records have same practice_street.
 
   Conclusion:
 
-    They represent the same individual. 
+    small point matches
 
 
-**Rule 6**
+  Points:
+
+    1
+
+**Individual Provider Match 6**
 
   Premise:
 
-    Two records have same gender, name, and practice street.
+    Two records have same gender, first_name, and last_name
 
   Conclusion:
 
-    They represent the same individual. 
+    Small point matches.
 
+
+  Points:
+
+    1
 
 **Organization Rules**
 
-**Rule 7**
+**Org Provider Match**
 
   Premise:
 
-    Two records have same specialty, practice street, practice unit, and practice city.
+    Two records have same primary_specialty, practice_street, practice_unit, and practice_city. 
 
   Conclusion:
 
-    They represent the same Organization. 
+    Represent same organization provider.
 
-**Rule 8**
+  Points:
+
+    5
+
+**Org Provider Match 2**
 
   Premise:
 
-    Two records have the same primary specialty.
+    Two records have the same practice_street, practice_unit, practice_region, and primary_specialty.
 
   Conclusion:
 
-    They represent the same Organization. 
-**Rule 9**
+    Represent same organization provider.
+
+  Points:
+
+    5
+
+**Org Provider Match 3**
 
   Premise:
 
-    Two records have same practice unit and same practice region.
+    Two records have same primary_specialty.
 
   Conclusion:
 
-    They represent the same Organization. 
-**Rule 10**
+    small point matches 
+
+  Points:
+
+    1
+
+**Org Provider Match 4**
 
   Premise:
 
-    Two records have same primary phone.
+    Two records have same practice_unit and practice_region
 
   Conclusion:
 
-    They represent the same Organization.
-**Rule 11**
+    small point matches
+
+  Points:
+
+    2
+
+**Org Provider Match 5**
 
   Premise:
 
-    Two records have same practice street, unit and country.
+    Two records have same primary_phone.
 
   Conclusion:
 
-    They represent the same Organization.
-**Rule 12**
+     	small point matches
+
+  Points:
+
+    2
+
+**Org Provider Match 6**
 
   Premise:
 
-    Two records have same mailing street, mailing city and mailing unit.
+    Two records have same practice_street, practice_unit, and practice_country.
 
   Conclusion:
 
-    They represent the same Organization.
+     	small point matches
+
+  Points:
+
+    3
+
+**Org Provider Match 7**
+
+  Premise:
+
+    Two records have same mailing_street, mailing_city, and mailing_unit.
+
+  Conclusion:
+
+     	 	small point matches
+
+  Points:
+
+    3
