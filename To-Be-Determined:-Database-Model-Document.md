@@ -9,7 +9,7 @@ Ian Kingsbury
 
 ## Entity Sets ##
 
-**Source:**
+**Sources:**
 +ID+:number, 
 Type:string, 
 Name:string, 
@@ -34,48 +34,58 @@ Primary Phone:string,
 Primary Specialty:string, 
 Secondary Specialty:string
 
-**Individual:**
-+Source ID+:number, 
+**Providers:**
++Source ID+:number,
+Is Sole Proprietor:boolean, 
+Primary Specialty:string, 
+Secondary Specialty:string
+
+**Individuals:** 
 Gender:string, 
-Date of Birth:date, 
-Is Sole Proprietor:boolean, 
-Primary Specialty:string, 
-Secondary Specialty:string
+Date of Birth:date
 
-**Organization:**
-+Source ID+:number, 
-Is Sole Proprietor:boolean, 
-Primary Specialty:string, 
-Secondary Specialty:string
+**Organizations:**
 
-**Location:**
+**Locations:**
 +ID+:number,
 Street:string, 
 Unit:string, 
 City:string, 
 Region:string, 
 Post Code:string, 
-County:string, 
-Country:string
+Country:string,
+County:string
 
-**Name:**
+**Names:**
 +ID+:number, 
 Name:string
 
-**Title:**
+**Titles:**
 +ID+:number, 
 Title:string
 
-**Credential:**
+**Credentials:**
 +ID+:number, 
 Credential:string
 
-**Phone Number:**
+**Phone Numbers:**
 +ID+:number
 Number:number
 
-**Mastered Record:**
-+ID+:number, 
+**Rules:**
++ID+:number
+Title:string,
+Description:string,
+PythonRule:string,
+Points:number
+
+**Matched Results:**
++LHS+:number
++RHS+:number
+Total:number
+
+**Mastered Records:**
++MID+:number, 
 Type:number, 
 Prefix:string, 
 First:string, 
@@ -92,40 +102,35 @@ Secondary Specialty:string
 
 
 ## Relationship Sets ##
-**Located At (Many Sources-to-Many Locations):**
+**Located At (Many Providers-to-Many Locations):**
 is Mailing Address:boolean
 
-**Has Name (Many Sources-to-Many Names):**
+**Has Name (Many Providers-to-Many Names):**
 is First Name:boolean, 
 is Middle Name:boolean
 
-**Has Title (Many Sources-to-Many Titles):**
+**Has Title (Many Providers-to-Many Titles):**
 is Prefix:boolean
 
-**Has Credential (Many Sources-to-Many Credentials):**
+**Has Credential (Many Providers-to-Many Credentials):**
 no clarifying attributes
 
-**Has Number (Many Sources-to-Many Numbers):**
+**Has Number (Many Providers-to-Many Numbers):**
 no clarifying attributes
 
-**Matched Rules (Many Sources-to-Many Rules):**
-ID:number, 
-Result:boolean
-
-**Matched Results (Many Sources-to-Many Sources):**
-ID:number,
-Total:boolean
-
-**Transformed Into (One-to-One):**
+**Matched Rules (Many Providers-to-Many Rules):**
 no clarifying attributes
 
-**Matched (Many-to-One):**
+**Standardized To (One Source-to-One Provider):**
+no clarifying attributes
+
+**Mastered To (Many Providers-to-One MasteredRecord):**
 no clarifying attributes
 
 ## Class Hierarchies ##
-Entity sets **Individual** and **Organization** are types of **Provider**.
+Entity sets **Individuals** and **Organizations** are types of **Providers**.
 
 
 ## Design E-R Diagram ##
 ---
-![TBD Beer. ](http://i.imgur.com/Ogfsjpx.png)
+![TBD Beer. ](http://i.imgur.com/AHnTFTJ.png)
