@@ -10,6 +10,6 @@
 
 # Appendix
 
-## SQL Statements
+## SQL Statements & Business Rules Implementation
 
 [GitHub](https://github.com/SharkBaitDLS/ToBeDetermined.git)
