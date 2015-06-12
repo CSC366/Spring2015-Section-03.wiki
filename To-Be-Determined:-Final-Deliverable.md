@@ -13,3 +13,8 @@
 ## SQL Statements & Business Rules Implementation
 
 [GitHub](https://github.com/SharkBaitDLS/ToBeDetermined.git)
+
+# Project Artifacts
+
+## Extracts
+[Drive link to data extracts. ](https://drive.google.com/folderview?id=0B0ntSOq2zhyPflM1N3pVOHpYRHNtUkpvT1llNlhkU1NmbllJQml5VS0zY0V1OVFOMUxJZE0&usp=sharing)
