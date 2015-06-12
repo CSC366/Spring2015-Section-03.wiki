@@ -8,7 +8,7 @@
 ###Final Deliverable
 Setup / Deletion
 * [Script To Load Source Providers](https://drive.google.com/file/d/0B-y8GlW3hJO4WVhVWlk2UUhHNkU/view?usp=sharing)
-* [Create Table Statements](https://drive.google.com/file/d/0B-y8GlW3hJO4bUJGUHZIQ1RIUnM/view?usp=sharing)
+* [Create Table Statements](https://drive.google.com/file/d/0BxSsXWxuN0UkcmlPN2szZ3hkcG8/view?usp=sharing)
 * [Delete Table Statements](https://drive.google.com/file/d/0B-y8GlW3hJO4QWdvdEJwMXNEcUE/view?usp=sharing)
 
 Audit Info
