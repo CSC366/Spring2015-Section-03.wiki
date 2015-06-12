@@ -12,4 +12,4 @@
 
 ## SQL Statements
 
-Link to GitHub. 
+[GitHub](https://github.com/SharkBaitDLS/ToBeDetermined.git)
