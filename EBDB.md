@@ -23,7 +23,7 @@ Organizations
 
 
 Individuals
-* [Individuals Config File](https://drive.google.com/file/d/0BxSsXWxuN0UkbFF6S0tfVUE3Nmc/view?usp=sharing)
+* [Individuals Config File](https://drive.google.com/file/d/0BxSsXWxuN0UkR2lBREg1ZWhwdDg/view?usp=sharing)
 * [Mastering Individuals Script](https://drive.google.com/file/d/0BxSsXWxuN0UkbFF6S0tfVUE3Nmc/view?usp=sharing)
 
 Flat Text Files
