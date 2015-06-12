@@ -39,4 +39,4 @@
 
 * [SQL Scripts](https://drive.google.com/folderview?id=0Bws-wv4fKBRqfld5RWk3cDk3WFg2aVlVLTk4THFOUy1nRDVNXzdKV3R0Ykg3UzVWZTA2RG8&usp=sharing)
 
-* [Zip File]()
+* [Zip File](https://drive.google.com/file/d/0B4pfMkYKlUqoOV8xMURvT0FscEE/view?usp=sharing)
